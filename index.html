@@ -1,0 +1,2561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Kaysaj Alternative Energy engineers integrated solar power, enterprise surveillance, and smart automation infrastructure for properties that cannot afford failure. Lagos, Nigeria.">
+<meta name="keywords" content="solar installation Lagos, CCTV installation Nigeria, smart home automation Lagos, hybrid inverter Nigeria, commercial surveillance, estate automation infrastructure">
+<meta property="og:title" content="Kaysaj Alternative Energy — Engineered Infrastructure">
+<meta property="og:description" content="Solar power. Surveillance. Automation. Engineered as one resilient ecosystem.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1a1f2e">
+<title>Kaysaj Alternative Energy — Engineered Infrastructure</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=DM+Serif+Display:ital@0;1&family=Syne:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ================================================================
+   KAYSAJ DESIGN SYSTEM v2
+   Background: Deep slate-blue ink — #1a1f2e base
+   Not black. Not navy. Engineered midnight.
+   ================================================================ */
+:root {
+  /* Background palette — blue-tinted deep slate */
+  --bg-0: #141820;
+  --bg-1: #1a1f2e;
+  --bg-2: #1f2538;
+  --bg-3: #252b40;
+  --bg-4: #2c3350;
+  --bg-5: #353d5c;
+
+  /* Ink / text */
+  --ink-50: #f2f1ee;
+  --ink-100: #dddbd4;
+  --ink-200: #b8b5ac;
+  --ink-300: #8e8b82;
+  --ink-400: #666359;
+  --ink-500: #484540;
+
+  /* Electric accent */
+  --el: #c8f542;
+  --el-dim: rgba(200,245,66,0.1);
+  --el-faint: rgba(200,245,66,0.04);
+
+  /* Borders */
+  --b-faint: rgba(255,255,255,0.045);
+  --b-dim: rgba(255,255,255,0.08);
+  --b-mid: rgba(255,255,255,0.13);
+  --b-bright: rgba(255,255,255,0.22);
+
+  /* Fonts */
+  --f-serif: 'DM Serif Display', Georgia, serif;
+  --f-sans: 'DM Sans', system-ui, sans-serif;
+  --f-label: 'Syne', system-ui, sans-serif;
+
+  /* Layout */
+  --max-w: 1280px;
+  --gutter: clamp(20px, 5vw, 80px);
+  --section: clamp(72px, 9vw, 130px);
+
+  /* Motion */
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-io: cubic-bezier(0.45, 0, 0.55, 1);
+}
+
+/* ---- Reset ---- */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* ================================================================
+   LIGHT THEME
+   ================================================================ */
+[data-theme="light"] {
+  --bg-0: #f5f4f1;
+  --bg-1: #f9f8f5;
+  --bg-2: #efefeb;
+  --bg-3: #e6e5e0;
+  --bg-4: #dddcd7;
+  --bg-5: #d4d2cc;
+
+  --ink-50: #141820;
+  --ink-100: #1e2230;
+  --ink-200: #2c3148;
+  --ink-300: #4a4f66;
+  --ink-400: #6b7080;
+  --ink-500: #8e9299;
+
+  --b-faint: rgba(0,0,0,0.05);
+  --b-dim: rgba(0,0,0,0.09);
+  --b-mid: rgba(0,0,0,0.15);
+  --b-bright: rgba(0,0,0,0.26);
+
+  --el: #5a8c00;
+  --el-dim: rgba(90,140,0,0.1);
+  --el-faint: rgba(90,140,0,0.05);
+}
+
+[data-theme="light"] .nav.scrolled {
+  background: rgba(249,248,245,0.94);
+}
+[data-theme="light"] .mobile-drawer {
+  background: var(--bg-0);
+}
+[data-theme="light"] .hero-grid {
+  background-image:
+    linear-gradient(rgba(0,0,0,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,0,0,0.04) 1px, transparent 1px);
+}
+[data-theme="light"] .hero-glow-1 {
+  background: radial-gradient(circle, rgba(90,140,0,0.07) 0%, transparent 65%);
+}
+[data-theme="light"] .hero-glow-2 {
+  background: radial-gradient(circle, rgba(80,100,180,0.04) 0%, transparent 70%);
+}
+[data-theme="light"] .hero-photo img { filter: grayscale(30%) contrast(1.0); opacity: 0.35; }
+[data-theme="light"] .hero-photo::before {
+  background:
+    linear-gradient(90deg, var(--bg-1) 0%, rgba(249,248,245,0.3) 40%, transparent 70%),
+    linear-gradient(0deg, var(--bg-1) 0%, transparent 35%);
+}
+[data-theme="light"] .closing-section__glow,
+[data-theme="light"] .closing-glow {
+  background: radial-gradient(ellipse, rgba(90,140,0,0.06) 0%, transparent 70%);
+}
+[data-theme="light"] body::after { opacity: 0.012; }
+[data-theme="light"] .inner-page { background: var(--bg-1); }
+[data-theme="light"] .inner-page-nav { background: rgba(249,248,245,0.96); }
+[data-theme="light"] .modal-overlay { background: rgba(200,198,190,0.75); }
+[data-theme="light"] .modal-box { background: var(--bg-1); }
+[data-theme="light"] #prog { background: var(--el); }
+
+/* Theme toggle button */
+.theme-toggle {
+  width: 36px; height: 36px; border-radius: 6px;
+  border: 1px solid var(--b-mid); background: none;
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer; transition: border-color 0.2s, background 0.2s;
+  flex-shrink: 0; color: var(--ink-300);
+}
+.theme-toggle:hover { border-color: var(--b-bright); color: var(--ink-50); background: var(--b-faint); }
+.theme-toggle svg { width: 16px; height: 16px; pointer-events: none; }
+.theme-toggle .icon-sun { display: none; }
+.theme-toggle .icon-moon { display: block; }
+[data-theme="light"] .theme-toggle .icon-sun { display: block; }
+[data-theme="light"] .theme-toggle .icon-moon { display: none; }
+
+/* Logo theme switching */
+.logo-dark { display: block; }
+.logo-light { display: none; }
+[data-theme="light"] .logo-dark { display: none; }
+[data-theme="light"] .logo-light { display: block; }
+
+html { scroll-behavior: smooth; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
+body {
+  background: var(--bg-1);
+  color: var(--ink-50);
+  font-family: var(--f-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  overflow-x: hidden;
+  transition: background 0.35s var(--ease-io), color 0.35s var(--ease-io);
+}
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-decoration: none; }
+button { border: none; background: none; cursor: pointer; font: inherit; color: inherit; }
+ul, ol { list-style: none; }
+textarea, input, select { font: inherit; }
+
+.wrap { width: 100%; max-width: var(--max-w); margin: 0 auto; padding: 0 var(--gutter); }
+
+/* ---- Type ---- */
+.label-text {
+  font-family: var(--f-label);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--el);
+}
+.label-dim { color: var(--ink-300); }
+
+h1,h2,h3,h4 { font-family: var(--f-serif); font-weight: 400; line-height: 1.05; }
+
+.d-xl { font-size: clamp(48px, 7vw, 104px); letter-spacing: -0.03em; line-height: 0.94; }
+.d-lg { font-size: clamp(38px, 5.2vw, 72px); letter-spacing: -0.025em; line-height: 0.98; }
+.d-md { font-size: clamp(26px, 3.2vw, 46px); letter-spacing: -0.02em; line-height: 1.06; }
+.d-sm { font-size: clamp(20px, 2.2vw, 30px); letter-spacing: -0.015em; line-height: 1.1; }
+
+.body-l { font-size: clamp(15px, 1.1vw, 18px); font-weight: 300; line-height: 1.65; color: var(--ink-200); }
+.body-m { font-size: 15px; font-weight: 300; line-height: 1.6; color: var(--ink-300); }
+
+/* ---- Reveal ---- */
+.rev {
+  opacity: 0; transform: translateY(24px);
+  transition: opacity 0.75s var(--ease), transform 0.75s var(--ease);
+}
+.rev.on { opacity: 1; transform: none; }
+.d1 { transition-delay: 80ms; }
+.d2 { transition-delay: 180ms; }
+.d3 { transition-delay: 280ms; }
+.d4 { transition-delay: 380ms; }
+.d5 { transition-delay: 480ms; }
+
+/* ---- Buttons ---- */
+.btn-p {
+  font-family: var(--f-label); font-size: 11px; font-weight: 700;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  padding: 15px 32px; background: var(--el); color: var(--bg-0);
+  border-radius: 3px; display: inline-flex; align-items: center; gap: 10px;
+  transition: opacity 0.2s, transform 0.2s; cursor: pointer; border: none;
+}
+.btn-p:hover { opacity: 0.87; transform: translateY(-1px); }
+.btn-p svg { width: 13px; height: 13px; flex-shrink: 0; }
+
+.btn-g {
+  font-family: var(--f-label); font-size: 11px; font-weight: 600;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  padding: 15px 32px; border: 1px solid var(--b-mid); color: var(--ink-200);
+  border-radius: 3px; display: inline-flex; align-items: center; gap: 10px;
+  transition: border-color 0.2s, color 0.2s, transform 0.2s; cursor: pointer; background: none;
+}
+.btn-g:hover { border-color: var(--b-bright); color: var(--ink-50); transform: translateY(-1px); }
+.btn-g svg { width: 13px; height: 13px; flex-shrink: 0; }
+
+/* ---- Noise grain ---- */
+body::after {
+  content: '';
+  position: fixed; inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  opacity: 0.022; pointer-events: none; z-index: 1000;
+}
+
+/* ================================================================
+   SCROLL PROGRESS
+   ================================================================ */
+#prog {
+  position: fixed; top: 0; left: 0; height: 2px;
+  background: var(--el); z-index: 999;
+  transform-origin: left; transform: scaleX(0);
+  transition: transform 0.08s linear;
+}
+
+/* ================================================================
+   NAV
+   ================================================================ */
+.nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 200;
+  padding: 18px 0;
+  transition: background 0.4s var(--ease-io), border-color 0.4s, padding 0.35s;
+  border-bottom: 1px solid transparent;
+}
+.nav.scrolled {
+  background: rgba(26,31,46,0.93);
+  backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+  border-color: var(--b-faint); padding: 12px 0;
+}
+.nav-inner { display: flex; align-items: center; justify-content: space-between; }
+
+.nav-logo { display: flex; align-items: center; gap: 0; }
+
+.nav-links { display: flex; align-items: center; gap: 32px; }
+.nav-link {
+  font-family: var(--f-label); font-size: 11px; font-weight: 500;
+  letter-spacing: 0.07em; color: var(--ink-300);
+  transition: color 0.2s; position: relative; padding-bottom: 2px;
+}
+.nav-link::after {
+  content: ''; position: absolute; bottom: -2px; left: 0;
+  width: 0; height: 1px; background: var(--el);
+  transition: width 0.3s var(--ease);
+}
+.nav-link:hover { color: var(--ink-50); }
+.nav-link:hover::after { width: 100%; }
+
+.nav-cta {
+  font-family: var(--f-label); font-size: 11px; font-weight: 700;
+  letter-spacing: 0.09em; padding: 9px 20px;
+  border: 1px solid var(--el); border-radius: 3px; color: var(--el);
+  transition: background 0.22s, color 0.22s;
+}
+.nav-cta:hover { background: var(--el); color: var(--bg-0); }
+
+.nav-burger { display: none; flex-direction: column; gap: 5px; padding: 4px; }
+.nav-burger span {
+  display: block; width: 22px; height: 1.5px; background: var(--ink-200);
+  transition: transform 0.3s, opacity 0.3s;
+}
+.nav-burger.open span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+.nav-burger.open span:nth-child(2) { opacity: 0; }
+.nav-burger.open span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+
+/* Mobile drawer */
+.mobile-drawer {
+  position: fixed; inset: 0; background: var(--bg-0);
+  z-index: 190; display: flex; flex-direction: column;
+  padding: 96px var(--gutter) 48px;
+  transform: translateX(100%); transition: transform 0.42s var(--ease);
+}
+.mobile-drawer.open { transform: none; }
+.mobile-drawer-links { display: flex; flex-direction: column; gap: 2px; margin-bottom: 40px; }
+.mobile-drawer-link {
+  font-family: var(--f-serif); font-size: 38px; color: var(--ink-300);
+  padding: 10px 0; border-bottom: 1px solid var(--b-faint);
+  transition: color 0.2s;
+}
+.mobile-drawer-link:hover { color: var(--ink-50); }
+.mobile-drawer-cta {
+  font-family: var(--f-label); font-size: 12px; font-weight: 700;
+  letter-spacing: 0.1em; padding: 18px; background: var(--el);
+  color: var(--bg-0); border-radius: 3px; text-align: center; margin-top: auto;
+}
+
+/* ================================================================
+   PAGE ROUTING (SPA)
+   ================================================================ */
+.page { display: none; }
+.page.active { display: block; }
+
+/* ================================================================
+   HERO
+   ================================================================ */
+#home { display: block; }
+
+.hero {
+  min-height: 100svh; display: flex; flex-direction: column;
+  justify-content: flex-end; padding-bottom: var(--section);
+  padding-top: 110px; position: relative; overflow: hidden;
+}
+
+/* Blueprint grid */
+.hero-grid {
+  position: absolute; inset: 0;
+  background-image:
+    linear-gradient(rgba(200,245,66,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(200,245,66,0.03) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: linear-gradient(to bottom, transparent 0%, rgba(0,0,0,0.5) 25%, rgba(0,0,0,0.3) 75%, transparent 100%);
+}
+
+/* Radial glows */
+.hero-glow {
+  position: absolute; border-radius: 50%; pointer-events: none;
+}
+.hero-glow-1 {
+  width: 700px; height: 700px;
+  background: radial-gradient(circle, rgba(200,245,66,0.055) 0%, transparent 65%);
+  top: -150px; right: -80px;
+}
+.hero-glow-2 {
+  width: 600px; height: 600px;
+  background: radial-gradient(circle, rgba(100,120,200,0.04) 0%, transparent 70%);
+  bottom: -100px; left: -100px;
+}
+
+/* Photo right */
+.hero-photo {
+  position: absolute; top: 0; right: 0; width: 48%; height: 100%; overflow: hidden;
+}
+.hero-photo::before {
+  content: ''; position: absolute; inset: 0; z-index: 1;
+  background:
+    linear-gradient(90deg, var(--bg-1) 0%, rgba(26,31,46,0.3) 40%, transparent 70%),
+    linear-gradient(0deg, var(--bg-1) 0%, transparent 35%);
+}
+.hero-photo img {
+  width: 100%; height: 100%; object-fit: cover;
+  object-position: center 30%; filter: grayscale(25%) contrast(1.08);
+  opacity: 0.5;
+}
+
+.hero-content { position: relative; z-index: 2; }
+
+.hero-eyebrow {
+  display: flex; align-items: center; gap: 12px; margin-bottom: 36px;
+}
+.hero-eyebrow-line { width: 36px; height: 1px; background: var(--el); }
+
+.hero-hl { max-width: 800px; margin-bottom: 32px; }
+.hero-hl em { font-style: italic; color: var(--ink-200); }
+
+.hero-sub { max-width: 460px; margin-bottom: 48px; }
+.hero-sub p {
+  font-size: clamp(14px, 1vw, 17px); font-weight: 300;
+  color: var(--ink-200); line-height: 1.7; margin-bottom: 6px;
+}
+
+.hero-actions { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+
+.hero-trust {
+  position: relative; z-index: 2;
+  border-top: 1px solid var(--b-faint); padding-top: 48px; margin-top: 56px;
+}
+.hero-trust-row {
+  display: flex; align-items: center; gap: clamp(20px, 3.5vw, 52px); flex-wrap: wrap;
+}
+.hero-trust-item { display: flex; align-items: center; gap: 9px; }
+.hero-trust-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--el); flex-shrink: 0; }
+.hero-trust-text {
+  font-family: var(--f-label); font-size: 13px; font-weight: 500; letter-spacing: 0.06em;
+  color: var(--ink-100); white-space: nowrap;
+}
+
+/* ================================================================
+   MARQUEE
+   ================================================================ */
+.marquee-bar {
+  border-top: 1px solid var(--b-faint); border-bottom: 1px solid var(--b-faint);
+  padding: 16px 0; overflow: hidden; background: var(--bg-2);
+}
+.marquee-track {
+  display: flex; width: max-content;
+  animation: scrollx 30s linear infinite;
+}
+.marquee-item {
+  display: flex; align-items: center; gap: 14px; padding: 0 44px; white-space: nowrap;
+}
+.marquee-item span {
+  font-family: var(--f-label); font-size: 13px; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--ink-200); font-weight: 500;
+}
+.marquee-dot { width: 4px; height: 4px; border-radius: 50%; background: var(--ink-400); }
+@keyframes scrollx { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+/* ================================================================
+   PROBLEM SECTION
+   ================================================================ */
+.problem {
+  padding: var(--section) 0;
+  border-top: 1px solid var(--b-faint);
+}
+.problem-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: clamp(40px, 6vw, 96px); align-items: start;
+}
+.problem-left { position: sticky; top: 110px; }
+.problem-eyebrow { margin-bottom: 24px; }
+.problem-hl { margin-bottom: 28px; }
+.problem-body {
+  font-size: 15px; font-weight: 300; color: var(--ink-200);
+  line-height: 1.7; margin-bottom: 36px;
+}
+.problem-body p { margin-bottom: 14px; }
+.problem-body strong { font-weight: 400; color: var(--ink-50); }
+
+.fail-card {
+  background: var(--bg-2); border: 1px solid var(--b-faint);
+  border-radius: 5px; padding: 28px 28px 28px 30px;
+  margin-bottom: 2px; position: relative; overflow: hidden;
+  transition: background 0.3s, border-color 0.3s;
+}
+.fail-card::before {
+  content: ''; position: absolute; top: 0; left: 0;
+  width: 2px; height: 0; background: var(--el);
+  transition: height 0.38s var(--ease);
+}
+.fail-card:hover { background: var(--bg-3); border-color: var(--b-dim); }
+.fail-card:hover::before { height: 100%; }
+.fail-when {
+  font-family: var(--f-label); font-size: 9px; letter-spacing: 0.13em;
+  color: var(--el); margin-bottom: 10px; display: block;
+}
+.fail-title {
+  font-family: var(--f-serif); font-size: 20px; color: var(--ink-50);
+  margin-bottom: 8px; line-height: 1.1;
+}
+.fail-body { font-size: 13px; font-weight: 300; color: var(--ink-300); line-height: 1.6; }
+
+/* ================================================================
+   SERVICES
+   ================================================================ */
+.services { padding: var(--section) 0; border-top: 1px solid var(--b-faint); }
+
+.services-header {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 40px; align-items: end; margin-bottom: clamp(52px, 7vw, 88px);
+}
+
+.services-tabs {
+  display: flex; border-bottom: 1px solid var(--b-faint);
+  gap: 0; margin-bottom: 56px; overflow-x: auto; scrollbar-width: none;
+}
+.services-tabs::-webkit-scrollbar { display: none; }
+.s-tab {
+  font-family: var(--f-label); font-size: 10px; font-weight: 600;
+  letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-400);
+  padding: 14px 28px 14px 0; border-bottom: 1px solid transparent;
+  margin-bottom: -1px; transition: color 0.2s, border-color 0.2s;
+  white-space: nowrap; cursor: pointer; background: none; border-top: none;
+  border-left: none; border-right: none;
+}
+.s-tab:hover { color: var(--ink-200); }
+.s-tab.on { color: var(--el); border-bottom-color: var(--el); }
+
+.s-panel { display: none; }
+.s-panel.on {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: clamp(40px, 6vw, 96px); align-items: start;
+  animation: fadeup 0.38s var(--ease);
+}
+@keyframes fadeup { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
+.sp-num {
+  font-family: var(--f-label); font-size: 10px; letter-spacing: 0.12em;
+  color: var(--ink-500); margin-bottom: 24px; display: block;
+}
+.sp-hl { margin-bottom: 20px; }
+.sp-body { font-size: 14px; font-weight: 300; line-height: 1.7; color: var(--ink-200); margin-bottom: 36px; }
+
+.cap-list { display: flex; flex-direction: column; }
+.cap-row {
+  display: flex; align-items: center; gap: 12px;
+  padding: 12px 0; border-bottom: 1px solid var(--b-faint);
+  font-size: 13px; font-weight: 300; color: var(--ink-300);
+  transition: color 0.2s;
+}
+.cap-row:first-child { border-top: 1px solid var(--b-faint); }
+.cap-row:hover { color: var(--ink-100); }
+.cap-row svg { width: 16px; height: 16px; flex-shrink: 0; opacity: 0.35; }
+
+.sp-img-wrap {
+  aspect-ratio: 4/5; border-radius: 4px; overflow: hidden;
+  background: var(--bg-3); position: relative;
+}
+.sp-img-wrap img {
+  width: 100%; height: 100%; object-fit: cover;
+  filter: grayscale(15%); transition: transform 0.7s var(--ease);
+}
+.sp-img-wrap:hover img { transform: scale(1.03); }
+.sp-stat {
+  position: absolute; bottom: 20px; left: 20px;
+  background: rgba(20,24,32,0.88); backdrop-filter: blur(10px);
+  border: 1px solid var(--b-dim); border-radius: 4px; padding: 14px 18px;
+}
+.sp-stat-num { font-family: var(--f-serif); font-size: 28px; color: var(--el); line-height: 1; margin-bottom: 3px; }
+.sp-stat-lbl { font-family: var(--f-label); font-size: 9px; letter-spacing: 0.1em; color: var(--ink-300); }
+
+/* ================================================================
+   CONFIGURATOR / ESTIMATE ENGINE
+   ================================================================ */
+.config-section { padding: var(--section) 0; border-top: 1px solid var(--b-faint); }
+.config-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: clamp(40px, 6vw, 96px); align-items: start;
+}
+.config-left {}
+.config-eyebrow { margin-bottom: 22px; }
+.config-hl { margin-bottom: 22px; }
+.config-body { font-size: 15px; font-weight: 300; line-height: 1.7; color: var(--ink-200); margin-bottom: 12px; }
+.config-note {
+  font-size: 13px; font-weight: 300; color: var(--ink-400); line-height: 1.6;
+  border-left: 2px solid var(--el); padding-left: 14px; margin-top: 24px;
+}
+
+/* Widget */
+.est-widget {
+  background: var(--bg-2); border: 1px solid var(--b-dim);
+  border-radius: 8px; overflow: hidden;
+}
+.est-widget-head {
+  padding: 18px 22px; border-bottom: 1px solid var(--b-faint);
+  display: flex; align-items: center; justify-content: space-between;
+}
+.est-widget-title {
+  font-family: var(--f-label); font-size: 10px; font-weight: 600;
+  letter-spacing: 0.1em; color: var(--ink-300);
+}
+.est-live {
+  display: flex; align-items: center; gap: 5px;
+  font-family: var(--f-label); font-size: 9px; color: var(--el); letter-spacing: 0.08em;
+}
+.est-live-dot {
+  width: 5px; height: 5px; border-radius: 50%; background: var(--el);
+  animation: blink 2s ease-in-out infinite;
+}
+@keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.3} }
+
+.est-body { padding: 22px; }
+
+/* Step progress */
+.est-steps {
+  display: flex; gap: 6px; margin-bottom: 24px;
+}
+.est-step-dot {
+  flex: 1; height: 2px; border-radius: 2px; background: var(--b-dim);
+  transition: background 0.3s;
+}
+.est-step-dot.done { background: var(--el); }
+.est-step-dot.active { background: rgba(200,245,66,0.5); }
+
+.est-q { margin-bottom: 20px; }
+.est-q-label {
+  font-family: var(--f-label); font-size: 10px; letter-spacing: 0.1em;
+  color: var(--ink-400); margin-bottom: 10px; display: block;
+}
+.est-opts { display: flex; gap: 8px; flex-wrap: wrap; }
+.est-opt {
+  padding: 8px 15px; border: 1px solid var(--b-dim);
+  border-radius: 3px; font-size: 13px; font-weight: 400;
+  color: var(--ink-300); cursor: pointer; transition: all 0.2s; background: none;
+  font-family: var(--f-sans);
+}
+.est-opt:hover { border-color: var(--b-bright); color: var(--ink-100); }
+.est-opt.sel { border-color: var(--el); color: var(--el); background: var(--el-faint); }
+
+.est-widget-foot {
+  padding: 18px 22px; border-top: 1px solid var(--b-faint);
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+}
+.est-foot-note { font-size: 11px; font-weight: 300; color: var(--ink-500); flex: 1; }
+.est-nav-btns { display: flex; gap: 8px; }
+.est-btn-back {
+  font-family: var(--f-label); font-size: 10px; font-weight: 600;
+  letter-spacing: 0.08em; padding: 9px 18px; border: 1px solid var(--b-dim);
+  border-radius: 3px; color: var(--ink-300); transition: all 0.2s; background: none;
+}
+.est-btn-back:hover { border-color: var(--b-mid); color: var(--ink-200); }
+.est-btn-next {
+  font-family: var(--f-label); font-size: 10px; font-weight: 700;
+  letter-spacing: 0.1em; padding: 9px 20px; background: var(--el);
+  color: var(--bg-0); border-radius: 3px; transition: opacity 0.2s; border: none;
+}
+.est-btn-next:hover { opacity: 0.85; }
+.est-btn-next:disabled { opacity: 0.35; cursor: not-allowed; }
+
+/* Result panel */
+.est-result { padding: 0 22px 22px; }
+.est-disclaimer {
+  background: rgba(200,245,66,0.06); border: 1px solid rgba(200,245,66,0.18);
+  border-radius: 5px; padding: 14px 16px; margin-bottom: 20px;
+}
+.est-disclaimer-title {
+  font-family: var(--f-label); font-size: 10px; font-weight: 700;
+  letter-spacing: 0.1em; color: var(--el); margin-bottom: 5px;
+}
+.est-disclaimer-body { font-size: 12px; font-weight: 300; color: var(--ink-300); line-height: 1.5; }
+.est-range-wrap { margin-bottom: 20px; }
+.est-range-label { font-family: var(--f-label); font-size: 9px; letter-spacing: 0.1em; color: var(--ink-400); margin-bottom: 6px; display: block; }
+.est-range-val { font-family: var(--f-serif); font-size: 32px; color: var(--ink-50); margin-bottom: 2px; line-height: 1; }
+.est-range-note { font-size: 11px; font-weight: 300; color: var(--ink-400); }
+.est-inclusions { margin-bottom: 20px; }
+.est-inclusion-row {
+  display: flex; align-items: flex-start; gap: 10px;
+  padding: 10px 0; border-bottom: 1px solid var(--b-faint);
+  font-size: 13px; font-weight: 300; color: var(--ink-300); line-height: 1.4;
+}
+.est-inclusion-row:first-child { border-top: 1px solid var(--b-faint); }
+.est-inclusion-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--el); flex-shrink: 0; margin-top: 6px; }
+.est-cta-row { display: flex; gap: 10px; flex-wrap: wrap; }
+.est-cta-primary {
+  flex: 1; padding: 12px 18px; background: var(--el); color: var(--bg-0);
+  border-radius: 3px; font-family: var(--f-label); font-size: 11px; font-weight: 700;
+  letter-spacing: 0.09em; text-align: center; cursor: pointer; border: none;
+  transition: opacity 0.2s;
+}
+.est-cta-primary:hover { opacity: 0.85; }
+.est-cta-ghost {
+  flex: 1; padding: 12px 18px; border: 1px solid var(--b-mid); color: var(--ink-300);
+  border-radius: 3px; font-family: var(--f-label); font-size: 11px; font-weight: 600;
+  letter-spacing: 0.09em; text-align: center; cursor: pointer; background: none;
+  transition: all 0.2s;
+}
+.est-cta-ghost:hover { border-color: var(--b-bright); color: var(--ink-100); }
+.est-restart {
+  display: block; text-align: center; margin-top: 14px;
+  font-size: 12px; font-weight: 300; color: var(--ink-500);
+  cursor: pointer; transition: color 0.2s;
+}
+.est-restart:hover { color: var(--ink-300); }
+
+/* ================================================================
+   PROJECTS
+   ================================================================ */
+.projects { padding: var(--section) 0; border-top: 1px solid var(--b-faint); }
+.projects-head {
+  display: flex; align-items: flex-end; justify-content: space-between;
+  margin-bottom: clamp(40px, 5vw, 72px); gap: 28px;
+}
+.proj-head-link {
+  font-family: var(--f-label); font-size: 10px; letter-spacing: 0.08em;
+  color: var(--ink-300); display: flex; align-items: center; gap: 7px;
+  white-space: nowrap; flex-shrink: 0; transition: color 0.2s, gap 0.2s;
+  padding-bottom: 2px; cursor: pointer; background: none; border: none;
+}
+.proj-head-link:hover { color: var(--ink-100); gap: 13px; }
+
+/* Asymmetric grid */
+.proj-grid {
+  display: grid; grid-template-columns: repeat(12, 1fr); gap: 2px;
+}
+.proj-card {
+  background: var(--bg-2); border-radius: 3px; overflow: hidden;
+  position: relative; cursor: pointer;
+  transition: transform 0.3s var(--ease);
+}
+.proj-card:hover { transform: translateY(-2px); }
+.proj-card.feat { grid-column: span 7; }
+.proj-card.std { grid-column: span 5; }
+.proj-card.half { grid-column: span 6; }
+
+.proj-media {
+  position: relative; overflow: hidden;
+}
+.proj-card.feat .proj-media { aspect-ratio: 4/3; }
+.proj-card.std .proj-media { aspect-ratio: 3/2; }
+.proj-card.half .proj-media { aspect-ratio: 16/9; }
+
+.proj-media img {
+  width: 100%; height: 100%; object-fit: cover;
+  filter: grayscale(20%) contrast(1.05);
+  transition: transform 0.7s var(--ease), filter 0.4s;
+}
+.proj-card:hover .proj-media img { transform: scale(1.04); filter: grayscale(5%); }
+.proj-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(0deg, rgba(20,24,32,0.9) 0%, transparent 55%);
+  opacity: 0; transition: opacity 0.35s;
+}
+.proj-card:hover .proj-overlay { opacity: 1; }
+
+.proj-info { padding: 18px; }
+.proj-type {
+  font-family: var(--f-label); font-size: 9px; letter-spacing: 0.1em;
+  color: var(--el); margin-bottom: 6px; display: block;
+}
+.proj-name {
+  font-family: var(--f-serif); font-size: clamp(16px, 1.8vw, 22px);
+  color: var(--ink-50); line-height: 1.1; margin-bottom: 6px;
+}
+.proj-meta { font-size: 12px; font-weight: 300; color: var(--ink-400); }
+
+/* ================================================================
+   EDUCATION
+   ================================================================ */
+.education { padding: var(--section) 0; border-top: 1px solid var(--b-faint); }
+.edu-head { max-width: 600px; margin-bottom: clamp(40px, 5vw, 72px); }
+.edu-eyebrow { margin-bottom: 22px; }
+.edu-hl { margin-bottom: 20px; }
+.edu-intro { font-size: 15px; font-weight: 300; color: var(--ink-200); line-height: 1.65; }
+
+.edu-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 1px; background: var(--b-faint);
+  border: 1px solid var(--b-faint); border-radius: 6px; overflow: hidden;
+}
+.edu-card {
+  background: var(--bg-1); padding: 32px 28px;
+  cursor: pointer; transition: background 0.3s; position: relative;
+}
+.edu-card:hover { background: var(--bg-2); }
+.edu-icon {
+  width: 38px; height: 38px; border: 1px solid var(--b-mid);
+  border-radius: 7px; display: flex; align-items: center; justify-content: center;
+  margin-bottom: 22px; transition: border-color 0.3s;
+}
+.edu-card:hover .edu-icon { border-color: var(--el); }
+.edu-icon svg { width: 18px; height: 18px; color: var(--ink-200); }
+.edu-title {
+  font-family: var(--f-serif); font-size: 18px; color: var(--ink-50);
+  line-height: 1.15; margin-bottom: 10px;
+}
+.edu-body { font-size: 13px; font-weight: 300; color: var(--ink-300); line-height: 1.6; }
+.edu-arrow {
+  position: absolute; bottom: 28px; right: 28px;
+  width: 20px; height: 20px; color: var(--el);
+  opacity: 0; transform: translate(-4px, 4px);
+  transition: opacity 0.3s, transform 0.3s var(--ease);
+}
+.edu-card:hover .edu-arrow { opacity: 1; transform: none; }
+
+/* ================================================================
+   INSPECTION / CONTACT
+   ================================================================ */
+.contact-sec {
+  padding: var(--section) 0; border-top: 1px solid var(--b-faint);
+  background: var(--bg-2);
+}
+.contact-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: clamp(40px, 6vw, 96px); align-items: start;
+}
+.contact-left {}
+.contact-eyebrow { margin-bottom: 22px; }
+.contact-hl { margin-bottom: 22px; }
+.contact-body { font-size: 15px; font-weight: 300; color: var(--ink-200); line-height: 1.7; margin-bottom: 36px; }
+
+.process-list { display: flex; flex-direction: column; margin-bottom: 40px; }
+.proc-step {
+  display: flex; gap: 20px; padding: 18px 0;
+  border-bottom: 1px solid var(--b-faint);
+}
+.proc-step:first-child { border-top: 1px solid var(--b-faint); }
+.proc-num {
+  font-family: var(--f-label); font-size: 10px; letter-spacing: 0.1em;
+  color: var(--ink-500); flex-shrink: 0; padding-top: 2px; min-width: 26px;
+}
+.proc-title { font-size: 14px; font-weight: 400; color: var(--ink-100); margin-bottom: 3px; }
+.proc-desc { font-size: 12px; font-weight: 300; color: var(--ink-400); line-height: 1.5; }
+
+/* Contact card */
+.contact-card {
+  background: var(--bg-3); border: 1px solid var(--b-dim);
+  border-radius: 8px; overflow: hidden;
+}
+.contact-card-head {
+  padding: 28px 28px 22px; border-bottom: 1px solid var(--b-faint);
+}
+.contact-card-hl {
+  font-family: var(--f-serif); font-size: 24px; color: var(--ink-50);
+  line-height: 1.1; margin-bottom: 6px;
+}
+.contact-card-sub { font-size: 13px; font-weight: 300; color: var(--ink-400); }
+
+.contact-form { padding: 24px 28px; }
+.f-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.f-field { margin-bottom: 12px; }
+.f-label {
+  font-family: var(--f-label); font-size: 9px; letter-spacing: 0.1em;
+  color: var(--ink-400); display: block; margin-bottom: 7px;
+}
+.f-input {
+  width: 100%; padding: 11px 14px; background: var(--bg-4);
+  border: 1px solid var(--b-faint); border-radius: 4px;
+  font-size: 13px; font-weight: 300; color: var(--ink-100);
+  outline: none; transition: border-color 0.2s, background 0.2s;
+}
+.f-input::placeholder { color: var(--ink-500); }
+.f-input:focus { border-color: var(--b-mid); background: var(--bg-5); }
+.f-select {
+  width: 100%; padding: 11px 14px; background: var(--bg-4);
+  border: 1px solid var(--b-faint); border-radius: 4px;
+  font-size: 13px; font-weight: 300; color: var(--ink-400);
+  outline: none; cursor: pointer; appearance: none; -webkit-appearance: none;
+}
+.f-select:focus { border-color: var(--b-mid); }
+.f-select option { background: var(--bg-3); color: var(--ink-100); }
+.f-submit {
+  width: 100%; padding: 14px; background: var(--el); color: var(--bg-0);
+  border-radius: 3px; font-family: var(--f-label); font-size: 11px;
+  font-weight: 700; letter-spacing: 0.1em; margin-top: 6px;
+  transition: opacity 0.2s; border: none; cursor: pointer;
+}
+.f-submit:hover { opacity: 0.86; }
+.f-submit:disabled { opacity: 0.4; cursor: not-allowed; }
+
+.wa-row {
+  padding: 18px 28px; border-top: 1px solid var(--b-faint);
+  display: flex; align-items: center; gap: 12px;
+  background: rgba(37,211,102,0.04);
+  transition: background 0.2s; cursor: pointer; text-decoration: none;
+  display: flex;
+}
+.wa-row:hover { background: rgba(37,211,102,0.08); }
+.wa-icon {
+  width: 30px; height: 30px; border-radius: 50%;
+  background: rgba(37,211,102,0.12); display: flex; align-items: center;
+  justify-content: center; flex-shrink: 0;
+}
+.wa-main { font-size: 13px; font-weight: 400; color: #25d366; }
+.wa-sub { font-size: 11px; font-weight: 300; color: var(--ink-400); }
+
+/* ================================================================
+   TESTIMONIALS
+   ================================================================ */
+.testimonials { padding: var(--section) 0; border-top: 1px solid var(--b-faint); }
+.test-head { text-align: center; margin-bottom: clamp(40px, 5vw, 68px); }
+.test-eyebrow { margin-bottom: 18px; display: flex; justify-content: center; }
+.test-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 2px; }
+.test-card { background: var(--bg-2); padding: 32px 28px; border-radius: 2px; }
+.test-q { font-family: var(--f-serif); font-size: 52px; color: var(--el); line-height: 0.4; margin-bottom: 20px; display: block; opacity: 0.35; }
+.test-text { font-family: var(--f-serif); font-style: italic; font-size: 17px; line-height: 1.5; color: var(--ink-100); margin-bottom: 28px; }
+.test-author { display: flex; align-items: center; gap: 12px; }
+.test-avatar {
+  width: 38px; height: 38px; border-radius: 50%; background: var(--bg-4);
+  border: 1px solid var(--b-mid); flex-shrink: 0; display: flex;
+  align-items: center; justify-content: center; font-family: var(--f-label);
+  font-size: 11px; font-weight: 600; color: var(--ink-300);
+}
+.test-name { font-size: 13px; font-weight: 400; color: var(--ink-100); margin-bottom: 2px; }
+.test-role { font-size: 11px; font-weight: 300; color: var(--ink-400); }
+
+/* ================================================================
+   CLOSING CTA
+   ================================================================ */
+.closing {
+  padding: var(--section) 0; border-top: 1px solid var(--b-faint);
+  position: relative; overflow: hidden;
+}
+.closing-glow {
+  position: absolute; width: 700px; height: 350px; border-radius: 50%;
+  background: radial-gradient(ellipse, rgba(200,245,66,0.045) 0%, transparent 70%);
+  top: 50%; left: 50%; transform: translate(-50%,-50%); pointer-events: none;
+}
+.closing-inner { text-align: center; max-width: 720px; margin: 0 auto; position: relative; z-index: 1; }
+.closing-eyebrow { margin-bottom: 28px; display: flex; justify-content: center; }
+.closing-hl { margin-bottom: 28px; }
+.closing-body { font-size: clamp(15px,1.1vw,17px); font-weight: 300; line-height: 1.7; color: var(--ink-200); margin-bottom: 48px; max-width: 520px; margin-left: auto; margin-right: auto; }
+.closing-actions { display: flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap; margin-bottom: 36px; }
+.closing-note { font-family: var(--f-label); font-size: 13px; font-weight: 400; letter-spacing: 0.05em; color: var(--ink-300); }
+
+/* ================================================================
+   FOOTER — MINIMAL
+   ================================================================ */
+.footer {
+  border-top: 1px solid var(--b-faint); padding: 48px 0 32px;
+  background: var(--bg-0);
+}
+.footer-inner {
+  display: flex; align-items: flex-start; justify-content: space-between;
+  gap: 40px; flex-wrap: wrap; margin-bottom: 40px;
+}
+.footer-brand { max-width: 260px; }
+.footer-brand-name {
+  font-family: var(--f-label); font-size: 13px; font-weight: 700;
+  letter-spacing: 0.05em; color: var(--ink-50); display: block; margin-bottom: 4px;
+}
+.footer-brand-tag {
+  font-family: var(--f-label); font-size: 8px; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--ink-500); display: block; margin-bottom: 14px;
+}
+.footer-brand-desc {
+  font-size: 12px; font-weight: 300; color: var(--ink-400); line-height: 1.6;
+}
+.footer-links-col {}
+.footer-col-title {
+  font-family: var(--f-label); font-size: 9px; font-weight: 600;
+  letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-400);
+  margin-bottom: 14px; display: block;
+}
+.footer-links { display: flex; flex-direction: column; gap: 8px; }
+.footer-link {
+  font-size: 12px; font-weight: 300; color: var(--ink-400);
+  transition: color 0.2s; cursor: pointer;
+}
+.footer-link:hover { color: var(--ink-100); }
+
+.footer-bottom {
+  padding-top: 24px; border-top: 1px solid var(--b-faint);
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 20px; flex-wrap: wrap;
+}
+.footer-copy { font-size: 11px; font-weight: 300; color: var(--ink-500); }
+.footer-legal { display: flex; gap: 20px; }
+.footer-legal-link {
+  font-size: 11px; font-weight: 300; color: var(--ink-500);
+  transition: color 0.2s; cursor: pointer;
+}
+.footer-legal-link:hover { color: var(--ink-300); }
+
+/* ================================================================
+   INNER PAGES (modal-style full pages)
+   ================================================================ */
+.inner-page {
+  display: none; position: fixed; inset: 0;
+  background: var(--bg-1); z-index: 300;
+  overflow-y: auto; overflow-x: hidden;
+}
+.inner-page.open { display: block; }
+.inner-page-nav {
+  position: sticky; top: 0; background: rgba(26,31,46,0.95);
+  backdrop-filter: blur(16px); border-bottom: 1px solid var(--b-faint);
+  padding: 16px 0; z-index: 10;
+}
+.inner-page-nav-inner { display: flex; align-items: center; justify-content: space-between; }
+.inner-page-back {
+  font-family: var(--f-label); font-size: 10px; font-weight: 600;
+  letter-spacing: 0.08em; color: var(--ink-300); display: flex;
+  align-items: center; gap: 8px; transition: color 0.2s; cursor: pointer;
+  background: none; border: none;
+}
+.inner-page-back:hover { color: var(--ink-50); }
+.inner-page-back svg { width: 14px; height: 14px; }
+.inner-page-title {
+  font-family: var(--f-label); font-size: 10px; font-weight: 600;
+  letter-spacing: 0.1em; color: var(--ink-300); text-transform: uppercase;
+}
+.inner-page-content {
+  max-width: 800px; margin: 0 auto;
+  padding: clamp(48px, 6vw, 80px) var(--gutter);
+}
+.inner-page-content h1 {
+  font-family: var(--f-serif); font-size: clamp(36px, 5vw, 56px);
+  color: var(--ink-50); line-height: 1.0; margin-bottom: 32px;
+  letter-spacing: -0.02em;
+}
+.inner-page-content h2 {
+  font-family: var(--f-serif); font-size: clamp(22px, 3vw, 30px);
+  color: var(--ink-50); line-height: 1.1; margin-bottom: 16px; margin-top: 40px;
+  letter-spacing: -0.015em;
+}
+.inner-page-content p {
+  font-size: 15px; font-weight: 300; color: var(--ink-200);
+  line-height: 1.75; margin-bottom: 16px;
+}
+.inner-page-content strong { font-weight: 400; color: var(--ink-50); }
+.inner-page-content ul {
+  list-style: none; margin-bottom: 20px;
+}
+.inner-page-content ul li {
+  font-size: 14px; font-weight: 300; color: var(--ink-200);
+  line-height: 1.65; padding: 8px 0; border-bottom: 1px solid var(--b-faint);
+  display: flex; align-items: flex-start; gap: 12px;
+}
+.inner-page-content ul li::before {
+  content: ''; width: 4px; height: 4px; border-radius: 50%;
+  background: var(--el); flex-shrink: 0; margin-top: 8px;
+}
+.inner-lede {
+  font-size: clamp(16px, 1.3vw, 19px); font-weight: 300;
+  color: var(--ink-100); line-height: 1.65; margin-bottom: 40px;
+  border-bottom: 1px solid var(--b-faint); padding-bottom: 40px;
+}
+
+/* Projects inner page */
+.projects-inner-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 32px;
+}
+.project-detail-card {
+  background: var(--bg-2); border-radius: 6px; overflow: hidden;
+  border: 1px solid var(--b-faint); transition: border-color 0.3s;
+}
+.project-detail-card:hover { border-color: var(--b-dim); }
+.project-detail-img {
+  aspect-ratio: 16/9; overflow: hidden; background: var(--bg-3);
+}
+.project-detail-img img {
+  width: 100%; height: 100%; object-fit: cover; filter: grayscale(15%);
+  transition: transform 0.6s var(--ease);
+}
+.project-detail-card:hover .project-detail-img img { transform: scale(1.04); }
+.project-detail-info { padding: 20px; }
+.project-detail-type {
+  font-family: var(--f-label); font-size: 9px; letter-spacing: 0.1em;
+  color: var(--el); margin-bottom: 6px; display: block;
+}
+.project-detail-name {
+  font-family: var(--f-serif); font-size: 20px; color: var(--ink-50);
+  line-height: 1.1; margin-bottom: 8px;
+}
+.project-detail-meta { font-size: 12px; font-weight: 300; color: var(--ink-400); margin-bottom: 12px; }
+.project-detail-desc { font-size: 13px; font-weight: 300; color: var(--ink-300); line-height: 1.6; }
+
+/* Knowledge article */
+.knowledge-article {}
+.knowledge-article h1 { margin-bottom: 20px; }
+.knowledge-eyebrow { margin-bottom: 20px; }
+.knowledge-list-nav {
+  display: flex; flex-direction: column; gap: 2px; margin-bottom: 48px;
+}
+.knowledge-list-item {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 18px 0; border-bottom: 1px solid var(--b-faint);
+  cursor: pointer; transition: background 0.2s;
+}
+.knowledge-list-item:first-child { border-top: 1px solid var(--b-faint); }
+.knowledge-list-title { font-family: var(--f-serif); font-size: 18px; color: var(--ink-100); }
+.knowledge-list-arrow { color: var(--ink-400); transition: color 0.2s, transform 0.2s; }
+.knowledge-list-item:hover .knowledge-list-title { color: var(--ink-50); }
+.knowledge-list-item:hover .knowledge-list-arrow { color: var(--el); transform: translateX(4px); }
+
+/* ================================================================
+   MODAL (success / alert)
+   ================================================================ */
+.modal-overlay {
+  position: fixed; inset: 0; background: rgba(20,24,32,0.85);
+  backdrop-filter: blur(8px); z-index: 500;
+  display: none; align-items: center; justify-content: center; padding: 24px;
+}
+.modal-overlay.open { display: flex; }
+.modal-box {
+  background: var(--bg-3); border: 1px solid var(--b-mid);
+  border-radius: 10px; padding: 40px; max-width: 440px; width: 100%;
+  text-align: center; position: relative;
+}
+.modal-icon {
+  width: 52px; height: 52px; border-radius: 50%; background: var(--el-dim);
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 20px; border: 1px solid rgba(200,245,66,0.3);
+}
+.modal-icon svg { width: 24px; height: 24px; color: var(--el); }
+.modal-title {
+  font-family: var(--f-serif); font-size: 26px; color: var(--ink-50);
+  margin-bottom: 12px;
+}
+.modal-body { font-size: 14px; font-weight: 300; color: var(--ink-300); line-height: 1.6; margin-bottom: 28px; }
+.modal-close {
+  font-family: var(--f-label); font-size: 11px; font-weight: 700;
+  letter-spacing: 0.1em; padding: 12px 28px; background: var(--el);
+  color: var(--bg-0); border-radius: 3px; border: none; cursor: pointer;
+  transition: opacity 0.2s;
+}
+.modal-close:hover { opacity: 0.85; }
+
+/* ================================================================
+   RESPONSIVE
+   ================================================================ */
+@media (max-width: 1024px) {
+  .problem-grid { grid-template-columns: 1fr; }
+  .problem-left { position: static; }
+  .services-header { grid-template-columns: 1fr; }
+  .s-panel.on { grid-template-columns: 1fr; }
+  .config-grid { grid-template-columns: 1fr; }
+  .contact-grid { grid-template-columns: 1fr; }
+  .projects-inner-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 768px) {
+  .nav-links { display: none; }
+  .nav-cta { display: none; }
+  .nav-burger { display: flex; }
+  .hero-photo { width: 100%; opacity: 0.25; }
+  .proj-grid { grid-template-columns: 1fr; }
+  .proj-card.feat,.proj-card.std,.proj-card.half { grid-column: span 1; }
+  .test-grid { grid-template-columns: 1fr; }
+  .footer-inner { flex-direction: column; }
+  .f-row { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  .hero-actions, .closing-actions { flex-direction: column; align-items: stretch; }
+  .btn-p, .btn-g { justify-content: center; }
+  .est-cta-row { flex-direction: column; }
+}
+</style>
+</head>
+<body>
+
+<!-- Progress -->
+<div id="prog" aria-hidden="true"></div>
+
+<!-- ================================================================
+     NAV
+     ================================================================ -->
+<nav class="nav" id="mainNav" aria-label="Main navigation">
+  <div class="wrap">
+    <div class="nav-inner">
+      <a href="/" onclick="showHome(event)" class="nav-logo" aria-label="Kaysaj Alternative Energy — Home" style="gap:0;align-items:center">
+        <!-- Dark mode logo (white version) -->
+        <svg class="logo-dark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 137.41 35.01" style="height:26px;width:auto" aria-hidden="true">
+          <defs>
+            <linearGradient id="ld1a" x1="-586.31" y1="-104.22" x2="-586.31" y2="-97.58" gradientTransform="translate(439.33 502.32) rotate(45.96)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f58020"/><stop offset="1" stop-color="#ffc434"/></linearGradient>
+            <linearGradient id="ld1b" x1="-586.16" y1="-99.43" x2="-586.16" y2="-94.06" xlink:href="#ld1a"/>
+            <linearGradient id="ld1c" x1="-662.69" y1="1754.03" x2="-662.69" y2="1760.67" gradientTransform="translate(-1623.76 765.09) rotate(-134.04)" xlink:href="#ld1a"/>
+            <linearGradient id="ld1d" x1="-662.54" y1="1758.82" x2="-662.54" y2="1764.19" gradientTransform="translate(-1623.76 765.09) rotate(-134.04)" xlink:href="#ld1a"/>
+          </defs>
+          <text style="font-family:Arial,sans-serif;font-size:3.74px;fill:#f1f2f2;letter-spacing:0.01em" transform="translate(63.58 27.58)">ALTERNATIVE ENERGY</text>
+          <text style="font-family:Arial,sans-serif;font-size:17.15px;fill:#e6e7e8;font-weight:900;letter-spacing:-.01em" transform="translate(52.95 21.2)">KAYSAJ</text>
+          <path fill="url(#ld1a)" d="M103.44,14.58l-1.06-3.67c-.03-.22-.37-.43-.76-.46l-.25-.02,4.94-2.43-2.87,6.59Z"/>
+          <path fill="url(#ld1b)" d="M100.17,13.46c-.2-.21-.15-.43.1-.56l2.36-1.16-.24-.82c-.03-.22-.37-.43-.76-.46l-.25-.02-4.15,2.04c-.37.18-.33.54.1.79l6.15,3.73-3.31-3.53Z"/>
+          <path fill="url(#ld1c)" d="M101.12,15.98l1.06,3.67c.03.22.37.43.76.46l.25.02-4.94,2.43,2.87-6.59Z"/>
+          <path fill="url(#ld1d)" d="M104.4,17.11c.2.21.15.43-.1.56l-2.36,1.16.24.82c.03.22.37.43.76.46l.25.02,4.15-2.04c.37-.18.33-.54-.1-.79l-6.15-3.73,3.31,3.53Z"/>
+          <path fill="#1c75bc" d="M32.19,19.46c.16-.02.24.07.32.14.81.73,1.62,1.46,2.42,2.2,1.28,1.16,2.55,2.33,3.84,3.49.18.16.19.26,0,.42-1.25,1.07-2.5,2.15-3.75,3.23-.3.26-.61.51-.9.78-.15.14-.23.12-.37-.03-1.54-1.74-3.08-3.48-4.62-5.22-.97-1.1-1.95-2.19-2.92-3.29-.2-.23-.19-.24.09-.31,1.9-.45,3.8-.9,5.71-1.36.07-.02.14-.03.17-.04Z"/>
+          <path fill="#1c75bc" d="M20.55,14.19c1.98.05,3.96.1,5.94.14.14,0,.26.05.36.15,1.38,1.26,2.77,2.52,4.16,3.78.11.1.22.19.32.29.05.05.13.09.1.17-.03.07-.11.06-.17.07-.79.15-1.57.3-2.36.45-1.17.22-2.34.43-3.51.66-.22.04-.34-.01-.48-.18-.92-1.05-1.85-2.09-2.78-3.13-.64-.72-1.28-1.44-1.92-2.16-.05-.06-.17-.12-.12-.22.04-.07.15-.03.23-.03.07,0,.14,0,.22,0v.02Z"/>
+          <path fill="#1c75bc" d="M36.41,18.46c.11-.01.19.06.26.12,1.72,1.37,3.43,2.75,5.15,4.11.18.15.15.24,0,.38-.74.63-1.48,1.26-2.21,1.9-.14.12-.22.09-.34-.01-1.74-1.56-3.47-3.11-5.21-4.67-.32-.29-.64-.58-.97-.86-.1-.09-.12-.16.04-.19,1.08-.25,2.16-.51,3.23-.77.02,0,.04,0,.05,0Z"/>
+          <path fill="#1c75bc" d="M15.88,9.48c.74.11,1.43.22,2.12.33,1.43.22,2.86.45,4.29.68.13.02.24.06.34.15,1.1,1.01,2.21,2.01,3.31,3.01.04.04.12.07.08.15-.03.05-.1.04-.15.03-1.48-.07-2.96-.14-4.45-.21-.61-.03-1.22-.07-1.83-.1-.11,0-.21-.03-.29-.12-1.12-1.26-2.25-2.53-3.38-3.79-.02-.02-.02-.05-.06-.13Z"/>
+          <path fill="#00aeef" d="M28.32,14.39c1,.09,2.02.01,3.02.1.14.01.26.04.37.13,1.31,1.05,2.62,2.09,3.92,3.13.05.04.14.08.11.16-.02.07-.11.05-.17.06-1.07.2-2.14.4-3.21.61-.15.03-.26-.02-.37-.12-.56-.5-1.13-1-1.69-1.51-.85-.75-1.69-1.51-2.54-2.27-.08-.07-.24-.15-.21-.26.04-.12.21-.05.32-.05.14,0,.29,0,.43,0Z"/>
+          <path fill="#1c75bc" d="M39.06,17.84c.14-.01.21.05.28.1,1.43,1.06,2.86,2.12,4.3,3.18.17.13.21.21.02.36-.41.33-.8.67-1.19,1.02-.14.13-.24.13-.39,0-1.06-.85-2.13-1.69-3.19-2.54-.59-.47-1.19-.94-1.78-1.41-.06-.05-.17-.09-.15-.17.02-.11.14-.09.22-.11.58-.14,1.16-.27,1.73-.41.06-.01.12-.03.15-.03Z"/>
+          <path fill="#1c75bc" d="M23.31,10.65c.54.08,1.03.16,1.53.24.79.12,1.58.25,2.38.37.24.04.44.12.63.27.96.78,1.93,1.54,2.89,2.31.06.05.13.09.15.18-.06.08-.14.06-.2.05-1.21-.05-2.43-.11-3.64-.17-.12,0-.23-.05-.32-.13-1.12-1-2.24-2-3.36-3-.01-.01-.02-.03-.05-.11Z"/>
+          <path fill="#1c75bc" d="M38.56,17.41c-.37.07-.69.14-1.01.2-.36.07-.73.13-1.09.21-.18.04-.31,0-.45-.12-1.25-.99-2.5-1.98-3.75-2.97-.07-.05-.2-.09-.16-.19.04-.09.16-.05.25-.04.74.01,1.48.04,2.21.05.12,0,.23.03.33.11,1.19.88,2.37,1.76,3.56,2.64.02.02.04.04.1.11Z"/>
+          <path fill="#1c75bc" d="M34.18,14.19c-.05.07-.13.04-.2.04-.78-.04-1.56-.07-2.35-.11-.12,0-.22-.06-.32-.14-1.01-.8-2.02-1.6-3.03-2.4-.04-.03-.1-.06-.08-.16.23.03.47.06.7.1.58.09,1.16.19,1.74.27.31.04.58.14.84.34.85.65,1.72,1.28,2.58,1.92.05.04.12.06.11.14Z"/>
+          <path fill="#fff" d="M11.06,12.32c.78-.75,1.33-1.53,1.92-2.25,1.63-1.98,3.24-3.98,4.86-5.97.31-.38.59-.74.35-1.28-.23-.5-.65-.52-1.1-.53-.15,0-.35,0-.37-.19-.02-.25.21-.24.37-.24,2.49,0,4.99,0,7.48,0,.07,0,.13.05.35.13-.64.11-1.12.2-1.61.29-1.43.27-2.67.92-3.62,2.02-1.24,1.42-2.37,2.92-3.62,4.33-1.43,1.61-2.7,3.35-4.16,4.92-.38.41-.38.66.02,1.07,2.38,2.46,4.74,4.95,7.1,7.43,2.48,2.61,4.89,5.28,7.45,7.8,2.5,2.47,5.56,3.95,9.06,4.47.33.05.66.14.99.21,0,.05.01.1.02.15-.56.1-1.11.26-1.67.29-4.53.27-8.36-1.27-11.52-4.5-2.15-2.2-4.25-4.47-6.41-6.66-1.83-1.86-3.6-3.77-5.41-5.64-.11-.11-.2-.32-.41-.22-.16.08-.12.26-.12.41,0,1.9-.03,3.81.02,5.71.03,1.29.88,2.23,2.17,2.51.09.02.19.04.28.06.17.04.37.07.36.29-.01.26-.24.25-.43.27-.13,0-.27,0-.4,0-2.23,0-4.46,0-6.68,0-.15,0-.31,0-.46,0-.15-.01-.33-.03-.36-.21-.04-.21.15-.23.29-.28.31-.1.63-.17.92-.3,1.11-.51,1.56-1.43,1.56-2.62,0-4.49,0-8.99,0-13.48,0-2.23,0-4.46,0-6.68,0-1.83-.71-2.73-2.48-3.15-.15-.04-.33-.04-.32-.25.01-.2.2-.2.35-.22.13-.01.27,0,.4,0,2.29,0,4.57,0,6.86,0,.1,0,.19,0,.29,0,.18.02.44-.04.44.24,0,.23-.23.21-.4.23-.66.05-1.17.39-1.64.84-.8.76-.78,1.74-.78,2.71,0,2.57.01,5.14.02,7.71,0,.15.02.3.04.59Z"/>
+          <path fill="#fff" d="M15.02,22.29c.31.03.4.22.53.35.55.55,1.05,1.17,1.65,1.66.87.69.95,1.44.58,2.44-1.42,3.87-4.3,5.79-8.24,6.39-3.53.54-7.11-1.26-8.72-4.43C-.73,25.62,0,21.87,2.3,19.22c.11-.13.22-.3.42-.14.21.17.08.34-.02.5-.58.94-1.06,1.94-1.4,2.99-.71,2.21-.73,4.38.77,6.3,1.33,1.71,3.16,2.6,5.28,2.87.98.13,1.98.06,2.95-.14,2.67-.57,4.36-2.36,4.79-5.08.21-1.29.17-2.58-.03-3.86-.02-.11-.02-.22-.04-.37Z"/>
+          <path fill="#fff" d="M2.78,7.97c.01-3.31,2.25-4.94,4.68-5.57.17-.04.44-.14.46.14.03.34.18.73-.18,1.01-.07.06-.17.09-.25.14-3.2,1.81-3.29,6.15-.14,8.07.43.26.62.54.59,1.05-.04.72-.02,1.45,0,2.17,0,.46-.18.53-.56.33-2.58-1.38-4.14-3.47-4.51-6.4-.04-.34-.07-.68-.09-.93Z"/>
+          <path fill="#fff" d="M14.58,4.78c0,.67,0,1.33,0,2,0,.17,0,.39-.21.41-.27.02-.26-.23-.27-.42-.02-.27,0-.53-.01-.8-.04-1.2-.81-2.12-2-2.27-.56-.07-.62-.35-.62-.81,0-.53.32-.58.71-.58.61,0,1.22,0,1.83,0,.4,0,.59.16.58.58-.02.63,0,1.26,0,1.89h0Z"/>
+        </svg>
+        <!-- Light mode logo (dark version) -->
+        <svg class="logo-light" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 135.19 32.31" style="height:26px;width:auto" aria-hidden="true">
+          <defs>
+            <linearGradient id="ll2a" x1="-638.77" y1="-71.6" x2="-638.77" y2="-64.96" gradientTransform="translate(497.02 516.01) rotate(45.96)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f58020"/><stop offset="1" stop-color="#ffc434"/></linearGradient>
+            <linearGradient id="ll2b" x1="-638.61" y1="-66.81" x2="-638.61" y2="-61.44" xlink:href="#ll2a"/>
+            <linearGradient id="ll2c" x1="-584.83" y1="1871.13" x2="-584.83" y2="1877.78" gradientTransform="translate(-1656.04 901.13) rotate(-134.04)" xlink:href="#ll2a"/>
+            <linearGradient id="ll2d" x1="-584.67" y1="1875.93" x2="-584.67" y2="1881.29" gradientTransform="translate(-1656.04 901.13) rotate(-134.04)" xlink:href="#ll2a"/>
+          </defs>
+          <text style="font-family:Arial,sans-serif;font-size:3.74px;fill:#010101;letter-spacing:0.01em" transform="translate(61.36 26.24)">ALTERNATIVE ENERGY</text>
+          <text style="font-family:Arial,sans-serif;font-size:17.15px;fill:#010101;font-weight:900;letter-spacing:-.01em" transform="translate(50.73 19.85)">KAYSAJ</text>
+          <path fill="url(#ll2a)" d="M101.22,13.24l-1.06-3.67c-.03-.22-.37-.43-.76-.46l-.25-.02,4.94-2.43-2.87,6.59Z"/>
+          <path fill="url(#ll2b)" d="M97.94,12.11c-.2-.21-.15-.43.1-.56l2.36-1.16-.24-.82c-.03-.22-.37-.43-.76-.46l-.25-.02-4.15,2.04c-.37.18-.33.54.1.79l6.15,3.73-3.31-3.53Z"/>
+          <path fill="url(#ll2c)" d="M98.9,14.63l1.06,3.67c.03.22.37.43.76.46l.25.02-4.94,2.43,2.87-6.59Z"/>
+          <path fill="url(#ll2d)" d="M102.17,15.76c.2.21.15.43-.1.56l-2.36,1.16.24.82c.03.22.37.43.76.46l.25.02,4.15-2.04c.37-.18.33-.54-.1-.79l-6.15-3.73,3.31,3.53Z"/>
+          <path fill="#272361" d="M29.71,17.97c.15-.01.22.06.29.13.75.68,1.49,1.35,2.24,2.03,1.18,1.08,2.36,2.15,3.54,3.22.17.15.17.24,0,.38-1.16.99-2.31,1.99-3.46,2.98-.28.24-.56.47-.83.72-.14.13-.22.11-.34-.03-1.42-1.61-2.84-3.22-4.26-4.82-.9-1.01-1.8-2.03-2.7-3.04-.19-.21-.18-.22.09-.28,1.76-.42,3.51-.83,5.27-1.25.06-.02.13-.03.16-.04Z"/>
+          <path fill="#272361" d="M18.97,13.1c1.83.04,3.66.09,5.48.13.13,0,.24.05.34.14,1.28,1.16,2.56,2.33,3.84,3.49.1.09.2.17.3.26.04.04.12.08.09.16-.03.06-.1.05-.15.06-.73.14-1.45.28-2.18.42-1.08.2-2.16.4-3.24.61-.2.04-.31-.01-.45-.16-.85-.97-1.71-1.93-2.56-2.89-.59-.66-1.18-1.33-1.77-2-.05-.06-.16-.11-.11-.2.04-.07.14-.03.21-.03.07,0,.13,0,.2,0v.02Z"/>
+          <path fill="#272361" d="M33.61,17.04c.1-.01.17.05.24.11,1.58,1.27,3.17,2.53,4.76,3.8.17.13.14.22,0,.35-.68.58-1.37,1.17-2.04,1.76-.13.11-.2.09-.32-.01-1.6-1.44-3.21-2.87-4.81-4.31-.3-.27-.59-.53-.89-.8-.1-.09-.11-.14.04-.18,1-.24,1.99-.47,2.99-.71.02,0,.03,0,.05,0Z"/>
+          <path fill="#272361" d="M14.66,8.75c.68.11,1.32.2,1.96.3,1.32.21,2.64.42,3.96.62.12.02.22.05.31.14,1.02.93,2.04,1.86,3.06,2.78.04.04.11.07.07.14-.03.05-.09.03-.14.03-1.37-.06-2.74-.12-4.11-.19-.56-.03-1.13-.06-1.69-.09-.1,0-.19-.03-.26-.11-1.04-1.17-2.08-2.33-3.12-3.5-.01-.02-.02-.04-.05-.12Z"/>
+          <path fill="#2ca5dc" d="M26.14,13.28c.93.09,1.86.01,2.79.09.13.01.24.04.34.12,1.21.97,2.42,1.93,3.62,2.89.05.04.13.07.1.15-.02.06-.1.05-.15.06-.99.19-1.98.37-2.96.56-.14.03-.24-.02-.34-.11-.52-.46-1.04-.93-1.56-1.39-.78-.7-1.56-1.39-2.34-2.09-.08-.07-.22-.14-.19-.24.04-.11.19-.04.29-.05.13,0,.27,0,.4,0Z"/>
+          <path fill="#272361" d="M36.05,16.47c.13-.01.19.04.26.09,1.32.98,2.64,1.96,3.97,2.94.16.12.19.19.02.33-.37.3-.74.62-1.09.94-.13.12-.23.12-.36,0-.98-.78-1.96-1.56-2.95-2.34-.55-.43-1.1-.86-1.64-1.3-.06-.04-.15-.08-.14-.16.02-.1.13-.09.2-.1.53-.13,1.07-.25,1.6-.38.06-.01.11-.03.14-.03Z"/>
+          <path fill="#272361" d="M21.52,9.83c.49.08.95.15,1.41.22.73.11,1.46.23,2.19.34.22.03.41.11.59.25.89.72,1.78,1.42,2.67,2.13.06.05.12.09.14.16-.05.07-.13.05-.19.05-1.12-.05-2.24-.1-3.36-.16-.11,0-.21-.05-.29-.12-1.04-.92-2.07-1.85-3.11-2.77-.01,0-.01-.03-.05-.1Z"/>
+          <path fill="#272361" d="M35.6,16.07c-.34.07-.64.13-.94.18-.33.06-.67.12-1,.19-.16.04-.28,0-.41-.11-1.15-.92-2.31-1.83-3.46-2.74-.06-.05-.18-.08-.14-.18.03-.09.15-.04.23-.04.68.01,1.36.03,2.04.05.11,0,.21.03.3.1,1.09.81,2.19,1.63,3.29,2.44.02.01.03.04.09.1Z"/>
+          <path fill="#272361" d="M31.55,13.1c-.05.06-.12.04-.18.04-.72-.03-1.44-.07-2.17-.1-.11,0-.21-.06-.29-.12-.93-.74-1.86-1.47-2.8-2.21-.04-.03-.09-.05-.07-.15.22.03.43.06.65.09.53.08,1.07.17,1.6.25.29.04.54.13.77.31.79.6,1.59,1.18,2.38,1.77.04.03.11.05.1.13Z"/>
+          <path fill="#010101" d="M10.21,11.37c.72-.69,1.22-1.41,1.78-2.08,1.51-1.83,2.99-3.68,4.49-5.51.28-.35.54-.69.32-1.19-.21-.47-.6-.48-1.01-.49-.14,0-.32,0-.34-.17-.02-.23.2-.22.34-.22,2.3,0,4.61,0,6.91,0,.06,0,.12.04.32.12-.59.11-1.04.18-1.48.27-1.32.25-2.46.85-3.34,1.86-1.14,1.31-2.19,2.7-3.35,4-1.32,1.48-2.49,3.09-3.84,4.54-.35.38-.35.61.02.99,2.2,2.27,4.37,4.57,6.55,6.86,2.29,2.4,4.52,4.87,6.88,7.2,2.31,2.28,5.13,3.64,8.36,4.13.31.05.61.13.92.2,0,.05.01.1.02.14-.51.09-1.02.24-1.54.27-4.18.25-7.72-1.17-10.63-4.15-1.99-2.03-3.92-4.12-5.92-6.15-1.69-1.71-3.32-3.48-4.99-5.21-.1-.1-.19-.3-.38-.21-.15.07-.11.24-.11.38,0,1.76-.02,3.52.01,5.27.03,1.2.82,2.06,2,2.32.09.02.17.04.26.06.16.04.34.07.33.27-.01.24-.22.23-.4.25-.12,0-.25,0-.37,0-2.06,0-4.11,0-6.17,0-.14,0-.28,0-.42,0-.14-.01-.3-.02-.33-.2-.03-.19.14-.22.27-.26.28-.09.58-.16.85-.28,1.03-.47,1.44-1.32,1.44-2.42,0-4.15,0-8.3,0-12.45,0-2.06,0-4.11,0-6.17,0-1.69-.66-2.52-2.29-2.91-.14-.03-.3-.04-.29-.23.01-.19.18-.19.32-.2.12,0,.25,0,.37,0,2.11,0,4.22,0,6.33,0,.09,0,.18,0,.26,0,.16.02.4-.04.4.22,0,.21-.21.2-.37.21-.61.05-1.08.36-1.51.77-.74.7-.72,1.61-.72,2.5,0,2.37.01,4.75.02,7.12,0,.14.02.28.04.55Z"/>
+          <path fill="#010101" d="M13.87,20.57c.28.03.37.2.49.32.51.51.96,1.08,1.52,1.53.8.64.87,1.32.53,2.25-1.31,3.57-3.97,5.34-7.61,5.9-3.26.5-6.56-1.16-8.05-4.09C-.67,23.65,0,20.19,2.13,17.74c.1-.12.21-.27.39-.13.19.15.08.32-.02.47-.54.87-.98,1.79-1.29,2.76-.65,2.04-.67,4.04.71,5.81,1.22,1.57,2.91,2.4,4.87,2.65.91.12,1.83.06,2.73-.13,2.47-.52,4.02-2.18,4.42-4.69.19-1.19.15-2.38-.03-3.57-.02-.1-.02-.2-.04-.34Z"/>
+          <path fill="#010101" d="M2.57,7.36c.01-3.05,2.07-4.56,4.32-5.15.15-.04.4-.13.43.13.03.31.16.67-.16.93-.07.05-.15.08-.23.13-2.96,1.67-3.04,5.68-.13,7.45.4.24.57.5.55.97-.03.67-.01,1.34,0,2,0,.42-.17.49-.52.3-2.38-1.27-3.82-3.2-4.16-5.91-.04-.31-.06-.63-.08-.86Z"/>
+          <path fill="#010101" d="M13.46,4.41c0,.62,0,1.23,0,1.85,0,.15,0,.36-.2.38-.25.02-.24-.21-.25-.38-.01-.25,0-.49-.01-.74-.04-1.11-.75-1.96-1.85-2.1-.51-.06-.57-.33-.57-.74,0-.49.3-.53.66-.54.56,0,1.13,0,1.69,0,.37,0,.55.15.54.54-.02.58,0,1.16,0,1.74h0Z"/>
+        </svg>
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="#services" class="nav-link" onclick="smoothTo(event,'services')">Services</a></li>
+        <li><a href="#projects" class="nav-link" onclick="openPage(event,'page-projects')">Projects</a></li>
+        <li><a href="#education" class="nav-link" onclick="openPage(event,'page-knowledge')">Knowledge</a></li>
+        <li><a href="#contact" class="nav-link" onclick="smoothTo(event,'contact-sec')">Contact</a></li>
+      </ul>
+
+      <a href="#contact" class="nav-cta" onclick="smoothTo(event,'contact-sec')">Book Inspection</a>
+
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      </button>
+
+      <button class="nav-burger" id="navBurger" aria-label="Open navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+
+<!-- Mobile drawer -->
+<div class="mobile-drawer" id="mobileDrawer" aria-hidden="true" role="dialog" aria-label="Navigation menu">
+  <nav class="mobile-drawer-links">
+    <a href="#services" class="mobile-drawer-link" onclick="drawerNav(event,'services')">Services</a>
+    <a href="#projects" class="mobile-drawer-link" onclick="drawerOpenPage(event,'page-projects')">Projects</a>
+    <a href="#education" class="mobile-drawer-link" onclick="drawerOpenPage(event,'page-knowledge')">Knowledge</a>
+    <a href="#contact" class="mobile-drawer-link" onclick="drawerNav(event,'contact-sec')">Contact</a>
+  </nav>
+  <button class="theme-toggle" id="themeToggleMobile" aria-label="Toggle light/dark mode" style="margin-bottom:20px;width:100%;border-radius:4px;height:44px;gap:10px;font-family:var(--f-label);font-size:11px;font-weight:600;letter-spacing:0.08em;color:var(--ink-300);" onclick="toggleTheme()">
+    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="width:16px;height:16px"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg>
+    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="width:16px;height:16px"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+    <span id="themeToggleLabel">Switch to Light Mode</span>
+  </button>
+  <a href="#contact" class="mobile-drawer-cta" onclick="drawerNav(event,'contact-sec')">Book a Site Inspection</a>
+</div>
+
+<!-- ================================================================
+     HOME (main single-page)
+     ================================================================ -->
+<main id="homeMain">
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="hero-hl">
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+  <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+
+  <div class="hero-photo" aria-hidden="true">
+    <img
+      src="./image/hero-installation.webp"
+      alt=""
+      loading="lazy"
+    >
+  </div>
+
+  <div class="wrap">
+    <div class="hero-content">
+      <div class="hero-eyebrow rev">
+        <div class="hero-eyebrow-line" aria-hidden="true"></div>
+        <span class="label-text">Integrated Energy · Security · Smart Infrastructure</span>
+      </div>
+
+      <h1 class="d-xl hero-hl rev d1" id="hero-hl">
+        Engineered for<br>
+        Properties That<br>
+        <em>Cannot Afford</em><br>
+        Failure.
+      </h1>
+
+      <div class="hero-sub rev d2">
+        <p>We design resilient solar systems, enterprise surveillance networks, and intelligent automation infrastructure for homes, businesses, and commercial facilities.</p>
+        <p style="color:var(--ink-300)">Built for continuity. Built for protection.</p>
+      </div>
+
+      <div class="hero-actions rev d3">
+        <button class="btn-p" onclick="smoothTo(null,'config-section')">
+          Get Infrastructure Estimate
+          <svg viewBox="0 0 13 13" fill="none" aria-hidden="true"><path d="M2 6.5h9M6.5 2l4.5 4.5-4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="btn-g" onclick="smoothTo(null,'contact-sec')">
+          Speak With an Engineer
+        </button>
+      </div>
+    </div>
+
+    <div class="hero-trust rev d4" aria-label="Company credentials">
+      <div class="hero-trust-row">
+        <div class="hero-trust-item"><div class="hero-trust-dot" aria-hidden="true"></div><span class="hero-trust-text">15+ Years Engineering</span></div>
+        <div class="hero-trust-item"><div class="hero-trust-dot" aria-hidden="true"></div><span class="hero-trust-text">Hybrid Power Systems</span></div>
+        <div class="hero-trust-item"><div class="hero-trust-dot" aria-hidden="true"></div><span class="hero-trust-text">Enterprise Surveillance</span></div>
+        <div class="hero-trust-item"><div class="hero-trust-dot" aria-hidden="true"></div><span class="hero-trust-text">Smart Automation</span></div>
+        <div class="hero-trust-item"><div class="hero-trust-dot" aria-hidden="true"></div><span class="hero-trust-text">Professional Site Audits</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-bar" aria-hidden="true">
+  <div class="marquee-track">
+    <div class="marquee-item"><span>Solar Infrastructure</span><span class="marquee-dot"></span></div>
+    <div class="marquee-item"><span>Battery Architecture</span><span class="marquee-dot"></span></div>
+    <div class="marquee-item"><span>Commercial CCTV</span><span class="marquee-dot"></span></div>
+    <div class="marquee-item"><span>Smart Automation</span><span class="marquee-dot"></span></div>
+    <div class="marquee-item"><span>Load Analysis</span><span class="marquee-dot"></span></div>
+    <div class="marquee-item"><span>Inverter Systems</span><span class="marquee-dot"></span></div>
+    <div class="marquee-item"><span>Access Control</span><span class="marquee-dot"></span></div>
+    <div class="marquee-item"><span>Site Inspections</span><span class="marquee-dot"></span></div>
+    <div class="marquee-item"><span>Estate Infrastructure</span><span class="marquee-dot"></span></div>
+    <div class="marquee-item"><span>Grid Protection</span><span class="marquee-dot"></span></div>
+    <div class="marquee-item"><span>Solar Infrastructure</span><span class="marquee-dot"></span></div>
+    <div class="marquee-item"><span>Battery Architecture</span><span class="marquee-dot"></span></div>
+    <div class="marquee-item"><span>Commercial CCTV</span><span class="marquee-dot"></span></div>
+    <div class="marquee-item"><span>Smart Automation</span><span class="marquee-dot"></span></div>
+    <div class="marquee-item"><span>Load Analysis</span><span class="marquee-dot"></span></div>
+    <div class="marquee-item"><span>Inverter Systems</span><span class="marquee-dot"></span></div>
+    <div class="marquee-item"><span>Access Control</span><span class="marquee-dot"></span></div>
+    <div class="marquee-item"><span>Site Inspections</span><span class="marquee-dot"></span></div>
+    <div class="marquee-item"><span>Estate Infrastructure</span><span class="marquee-dot"></span></div>
+    <div class="marquee-item"><span>Grid Protection</span><span class="marquee-dot"></span></div>
+  </div>
+</div>
+
+<!-- PROBLEM -->
+<section class="problem" aria-labelledby="prob-hl">
+  <div class="wrap">
+    <div class="problem-grid">
+      <div class="problem-left">
+        <div class="problem-eyebrow rev"><span class="label-text">Infrastructure, Not Installations</span></div>
+        <h2 class="d-md problem-hl rev d1" id="prob-hl">Most providers install products.<br><em>We engineer environments.</em></h2>
+        <div class="problem-body rev d2">
+          <p>Every solar system, surveillance network, inverter architecture, and automation layer we deploy is designed to function as part of a <strong>connected infrastructure ecosystem</strong> — not isolated hardware that happens to share a building.</p>
+          <p>The difference is cleaner installations, longer equipment lifespan, and systems that do not fail when they are needed most.</p>
+        </div>
+        <button class="btn-g rev d3" onclick="smoothTo(null,'services')">
+          See How We Work
+          <svg viewBox="0 0 13 13" fill="none" aria-hidden="true"><path d="M2 6.5h9M6.5 2l4.5 4.5-4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+
+      <div>
+        <div class="fail-card rev">
+          <span class="fail-when">During a blackout</span>
+          <h3 class="fail-title">Undersized inverters shut down first.</h3>
+          <p class="fail-body">Wrong sizing means your system runs fine on quiet days and collapses under real load during grid failure. A properly engineered system is sized for peak demand, not averages.</p>
+        </div>
+        <div class="fail-card rev d1">
+          <span class="fail-when">During a security breach</span>
+          <h3 class="fail-title">Cameras with no backup power go dark.</h3>
+          <p class="fail-body">Most CCTV installations have no isolated power protection. When electricity fails, surveillance fails with it. This is an engineering problem, not a product problem.</p>
+        </div>
+        <div class="fail-card rev d2">
+          <span class="fail-when">After 18 months</span>
+          <h3 class="fail-title">Cheap cables accelerate battery degradation.</h3>
+          <p class="fail-body">Undersized wiring creates resistance and heat. Over time this quietly reduces battery lifespan and system efficiency — well before any visible failure occurs.</p>
+        </div>
+        <div class="fail-card rev d3">
+          <span class="fail-when">During critical operational hours</span>
+          <h3 class="fail-title">Disconnected systems cannot protect each other.</h3>
+          <p class="fail-body">Solar, surveillance, and automation operating in isolation cannot share power loads, trigger alerts, or respond intelligently. Integration is what separates infrastructure from hardware.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services" aria-labelledby="services-hl">
+  <div class="wrap">
+    <div class="services-header">
+      <div>
+        <div class="rev"><span class="label-text">What We Build</span></div>
+        <h2 class="d-lg rev d1" id="services-hl">Three systems.<br>One <em>resilient ecosystem.</em></h2>
+      </div>
+      <p class="body-l rev d2">Every service we offer is designed to interconnect. Power infrastructure protects your surveillance. Automation manages your energy load. Security protocols respond to power events. This is intentional engineering.</p>
+    </div>
+
+    <div class="services-tabs" role="tablist" aria-label="Services">
+      <button class="s-tab on" role="tab" aria-selected="true" aria-controls="panel-energy" onclick="sTab('energy',this)">01 — Renewable Energy</button>
+      <button class="s-tab" role="tab" aria-selected="false" aria-controls="panel-surveillance" onclick="sTab('surveillance',this)">02 — Surveillance Systems</button>
+      <button class="s-tab" role="tab" aria-selected="false" aria-controls="panel-automation" onclick="sTab('automation',this)">03 — Smart Automation</button>
+    </div>
+
+    <!-- Energy -->
+    <div class="s-panel on" id="panel-energy" role="tabpanel">
+      <div>
+        <span class="sp-num">01 / 03</span>
+        <h3 class="d-md sp-hl"><em>Reliable power</em><br>is operational<br>protection.</h3>
+        <p class="sp-body">We design and deploy hybrid solar systems, lithium battery storage, and inverter architectures engineered for unstable grid conditions. Every system is sized around your actual energy behavior — not estimates — with load balancing, surge protection, and future scalability designed in from day one.</p>
+        <div class="cap-list">
+          <div class="cap-row"><svg viewBox="0 0 16 16" fill="none"><path d="M8 1L14 5V11L8 15L2 11V5L8 1Z" stroke="currentColor" stroke-width="1.2"/></svg>Hybrid solar system design and deployment</div>
+          <div class="cap-row"><svg viewBox="0 0 16 16" fill="none"><rect x="2" y="4" width="12" height="8" rx="1.5" stroke="currentColor" stroke-width="1.2"/><path d="M5 4V3M11 4V3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>Lithium battery architecture and sizing</div>
+          <div class="cap-row"><svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.2"/><path d="M8 5v3l2.5 2.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>Smart inverter deployment and configuration</div>
+          <div class="cap-row"><svg viewBox="0 0 16 16" fill="none"><path d="M2 12L5 7L8 9.5L11 4L14 8" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Load analysis and energy optimization planning</div>
+          <div class="cap-row"><svg viewBox="0 0 16 16" fill="none"><path d="M8 1l1.8 4.5h4.7L10.7 8.8l1.5 4.7L8 11l-4.2 2.5 1.5-4.7L1.5 5.5h4.7z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>Surge and voltage protection systems</div>
+          <div class="cap-row"><svg viewBox="0 0 16 16" fill="none"><rect x="2" y="2" width="12" height="12" rx="2.5" stroke="currentColor" stroke-width="1.2"/><path d="M5 8h6M8 5v6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>Commercial backup infrastructure planning</div>
+        </div>
+      </div>
+      <div>
+        <div class="sp-img-wrap">
+          <img src="./image/service-solar.webp" alt="Solar panel installation — replace with Kaysaj project photography" loading="lazy">
+          <div class="sp-stat"><div class="sp-stat-num">15+</div><div class="sp-stat-lbl">Years Deployed</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Surveillance -->
+    <div class="s-panel" id="panel-surveillance" role="tabpanel">
+      <div>
+        <span class="sp-num">02 / 03</span>
+        <h3 class="d-md sp-hl">Security fails<br>when it<br><em>matters most.</em></h3>
+        <p class="sp-body">We deploy high-performance CCTV infrastructure designed for continuous visibility, remote access, and evidence retention. Structured surveillance networks with clean cable management, isolated backup power, and scalable monitoring architecture — built to operate when conditions are worst.</p>
+        <div class="cap-list">
+          <div class="cap-row"><svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="3" stroke="currentColor" stroke-width="1.2"/><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.2" stroke-dasharray="2 1.5"/></svg>Commercial CCTV system design</div>
+          <div class="cap-row"><svg viewBox="0 0 16 16" fill="none"><rect x="2" y="4" width="12" height="8" rx="1.5" stroke="currentColor" stroke-width="1.2"/><path d="M8 12v2M6 14h4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>Remote monitoring infrastructure</div>
+          <div class="cap-row"><svg viewBox="0 0 16 16" fill="none"><rect x="3" y="3" width="10" height="10" rx="2" stroke="currentColor" stroke-width="1.2"/><path d="M5 8h6M8 5v6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>NVR and storage architecture planning</div>
+          <div class="cap-row"><svg viewBox="0 0 16 16" fill="none"><path d="M3 13L8 3L13 13" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 10h5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>Perimeter surveillance and camera positioning</div>
+          <div class="cap-row"><svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M3 5h10M3 11h10" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>Structured cable and conduit systems</div>
+          <div class="cap-row"><svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.2"/><path d="M5.5 8l2 2 3-3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>Power-isolated surveillance backup systems</div>
+        </div>
+      </div>
+      <div>
+        <div class="sp-img-wrap">
+          <img src="./image/service-cctv.webp" alt="CCTV surveillance installation — replace with Kaysaj project photography" loading="lazy">
+          <div class="sp-stat"><div class="sp-stat-num">24/7</div><div class="sp-stat-lbl">Continuous Coverage</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Automation -->
+    <div class="s-panel" id="panel-automation" role="tabpanel">
+      <div>
+        <span class="sp-num">03 / 03</span>
+        <h3 class="d-md sp-hl">Buildings that<br>respond to<br><em>the people in them.</em></h3>
+        <p class="sp-body">We design automation systems that unify access control, lighting, security, and environmental management into one controlled ecosystem. The result is cleaner operations, better energy efficiency, and full property control from any location, at any time.</p>
+        <div class="cap-list">
+          <div class="cap-row"><svg viewBox="0 0 16 16" fill="none"><rect x="5" y="2" width="6" height="9" rx="1" stroke="currentColor" stroke-width="1.2"/><path d="M8 11v3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><circle cx="8" cy="6.5" r="1.2" fill="currentColor" opacity="0.4"/></svg>Smart access control systems</div>
+          <div class="cap-row"><svg viewBox="0 0 16 16" fill="none"><path d="M3.5 9L8 3.5L12.5 9V14H3.5V9Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>Automated gate and entry management</div>
+          <div class="cap-row"><svg viewBox="0 0 16 16" fill="none"><circle cx="8" cy="6.5" r="3.5" stroke="currentColor" stroke-width="1.2"/><path d="M8 10v4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><path d="M5.5 12.5h5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>Smart lighting infrastructure</div>
+          <div class="cap-row"><svg viewBox="0 0 16 16" fill="none"><rect x="2" y="4" width="8" height="6" rx="1.5" stroke="currentColor" stroke-width="1.2"/><path d="M10 6.5h4M14 6.5L12.5 5M14 6.5L12.5 8" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>Remote property management systems</div>
+          <div class="cap-row"><svg viewBox="0 0 16 16" fill="none"><path d="M8 2C8 2 3.5 5.5 3.5 9a4.5 4.5 0 009 0C12.5 5.5 8 2 8 2Z" stroke="currentColor" stroke-width="1.2"/></svg>Motion and environmental sensor automation</div>
+          <div class="cap-row"><svg viewBox="0 0 16 16" fill="none"><rect x="2" y="2" width="12" height="12" rx="2.5" stroke="currentColor" stroke-width="1.2"/><path d="M5 8h6M8 5v6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>Estate and commercial automation planning</div>
+        </div>
+      </div>
+      <div>
+        <div class="sp-img-wrap">
+          <img src="https://images.unsplash.com/photo-1558002038-1055907df827?w=800&q=80&auto=format&fit=crop" alt="Smart automation system — replace with Kaysaj project photography" loading="lazy">
+          <div class="sp-stat"><div class="sp-stat-num">360°</div><div class="sp-stat-lbl">Property Control</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ESTIMATE CONFIGURATOR -->
+<section class="config-section" id="config-section" aria-labelledby="config-hl">
+  <div class="wrap">
+    <div class="config-grid">
+      <div class="config-left">
+        <div class="config-eyebrow rev"><span class="label-text">Engineering Estimate</span></div>
+        <h2 class="d-md config-hl rev d1" id="config-hl">Size your system<br>before you<br><em>invest in it.</em></h2>
+        <p class="config-body rev d2">Infrastructure decisions should not begin with a salesperson. They should begin with an honest engineering assessment. Our configurator gives you a realistic rough estimate of what your requirements could involve — before a single naira is committed.</p>
+        <div class="config-note rev d3">
+          <strong style="color:var(--ink-100)">Important:</strong> These figures are directional estimates only. Component costs, import duties, exchange rates, and site conditions all affect the final investment. Every quote requires a professional site inspection. Use this to understand scope — not to budget precisely.
+        </div>
+      </div>
+
+      <div class="rev d2">
+        <div class="est-widget" id="estimator">
+          <div class="est-widget-head">
+            <span class="est-widget-title">Infrastructure Estimate Tool</span>
+            <div class="est-live"><div class="est-live-dot" aria-hidden="true"></div>Active</div>
+          </div>
+
+          <!-- Step progress -->
+          <div class="est-body" id="est-steps-view">
+            <div class="est-steps" id="stepDots" aria-label="Progress">
+              <div class="est-step-dot active"></div>
+              <div class="est-step-dot"></div>
+              <div class="est-step-dot"></div>
+              <div class="est-step-dot"></div>
+            </div>
+
+            <!-- Step 1 -->
+            <div id="est-step-1">
+              <div class="est-q">
+                <span class="est-q-label">01 — What type of property?</span>
+                <div class="est-opts" role="group" aria-label="Property type">
+                  <button class="est-opt" data-grp="prop" data-val="residence" onclick="estPick(this)">Residence</button>
+                  <button class="est-opt" data-grp="prop" data-val="commercial" onclick="estPick(this)">Commercial</button>
+                  <button class="est-opt" data-grp="prop" data-val="estate" onclick="estPick(this)">Estate / Development</button>
+                  <button class="est-opt" data-grp="prop" data-val="industrial" onclick="estPick(this)">Industrial</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div id="est-step-2" style="display:none">
+              <div class="est-q">
+                <span class="est-q-label">02 — What infrastructure do you need?</span>
+                <div class="est-opts" role="group" aria-label="Infrastructure type">
+                  <button class="est-opt" data-grp="infra" data-val="solar" onclick="estPick(this)">Solar + Battery</button>
+                  <button class="est-opt" data-grp="infra" data-val="cctv" onclick="estPick(this)">CCTV Surveillance</button>
+                  <button class="est-opt" data-grp="infra" data-val="automation" onclick="estPick(this)">Smart Automation</button>
+                  <button class="est-opt" data-grp="infra" data-val="full" onclick="estPick(this)">Full Integrated System</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div id="est-step-3" style="display:none">
+              <div class="est-q">
+                <span class="est-q-label">03 — Approximate power load requirement?</span>
+                <div class="est-opts" role="group" aria-label="Load requirement">
+                  <button class="est-opt" data-grp="load" data-val="small" onclick="estPick(this)">Under 5 kVA</button>
+                  <button class="est-opt" data-grp="load" data-val="medium" onclick="estPick(this)">5 – 15 kVA</button>
+                  <button class="est-opt" data-grp="load" data-val="large" onclick="estPick(this)">15 – 30 kVA</button>
+                  <button class="est-opt" data-grp="load" data-val="xlarge" onclick="estPick(this)">30 kVA+</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 4 -->
+            <div id="est-step-4" style="display:none">
+              <div class="est-q">
+                <span class="est-q-label">04 — How many days of backup autonomy?</span>
+                <div class="est-opts" role="group" aria-label="Backup requirement">
+                  <button class="est-opt" data-grp="backup" data-val="minimal" onclick="estPick(this)">8 – 12 hours</button>
+                  <button class="est-opt" data-grp="backup" data-val="standard" onclick="estPick(this)">1 – 2 days</button>
+                  <button class="est-opt" data-grp="backup" data-val="extended" onclick="estPick(this)">3 – 5 days</button>
+                  <button class="est-opt" data-grp="backup" data-val="critical" onclick="estPick(this)">7+ days (critical)</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Result view -->
+          <div id="est-result-view" style="display:none">
+            <div class="est-result">
+              <div class="est-disclaimer">
+                <div class="est-disclaimer-title">⚠ Rough Estimate — Not a Quote</div>
+                <div class="est-disclaimer-body">This is a directional range based on typical project costs. Your actual investment will depend on site conditions, exact equipment specifications, and current market pricing. A professional site inspection is required before any final figures can be provided.</div>
+              </div>
+              <div class="est-range-wrap">
+                <span class="est-range-label">Estimated investment range</span>
+                <div class="est-range-val" id="estRangeVal">₦ 0 – 0</div>
+                <div class="est-range-note" id="estRangeNote">Based on your selections</div>
+              </div>
+              <div class="est-inclusions" id="estInclusions">
+                <!-- Populated by JS -->
+              </div>
+              <div class="est-cta-row">
+                <button class="est-cta-primary" onclick="smoothTo(null,'contact-sec')">Get Accurate Quote</button>
+                <a href="https://wa.me/2340000000000?text=I%20used%20the%20estimate%20tool%20and%20would%20like%20a%20proper%20quote." class="est-cta-ghost" target="_blank" rel="noopener">WhatsApp Us</a>
+              </div>
+              <span class="est-restart" onclick="estReset()" role="button" tabindex="0">← Start over</span>
+            </div>
+          </div>
+
+          <div class="est-widget-foot">
+            <span class="est-foot-note" id="estFootNote">Select an option above to continue</span>
+            <div class="est-nav-btns">
+              <button class="est-btn-back" id="estBackBtn" onclick="estBack()" style="display:none">Back</button>
+              <button class="est-btn-next" id="estNextBtn" onclick="estNext()" disabled>Continue</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS PREVIEW -->
+<section class="projects" id="projects-preview" aria-labelledby="proj-hl">
+  <div class="wrap">
+    <div class="projects-head">
+      <div>
+        <div class="rev"><span class="label-text">Verified Installations</span></div>
+        <h2 class="d-lg rev d1" id="proj-hl">Real systems.<br><em>Real properties.</em></h2>
+      </div>
+      <button class="proj-head-link rev d2" onclick="openPage(null,'page-projects')" aria-label="View all projects">
+        View All Projects
+        <svg width="13" height="13" viewBox="0 0 13 13" fill="none" aria-hidden="true"><path d="M2 6.5h9M6.5 2l4.5 4.5-4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+
+    <div class="proj-grid rev">
+      <article class="proj-card feat" onclick="openPage(null,'page-projects')">
+        <div class="proj-media">
+          <img src="./image/project-lekki.webp" alt="Lekki Phase 1 residential estate — 15kVA hybrid solar installation" loading="lazy">
+          <div class="proj-overlay" aria-hidden="true"></div>
+        </div>
+        <div class="proj-info">
+          <span class="proj-type">Residential · Solar + Battery</span>
+          <h3 class="proj-name">Lekki Phase 1 Estate Residence</h3>
+          <p class="proj-meta">15kVA hybrid system · 20kWh lithium storage · Lagos</p>
+        </div>
+      </article>
+
+      <article class="proj-card std" onclick="openPage(null,'page-projects')">
+        <div class="proj-media">
+          <img src="./image/project-vgc.webp" alt="VGC corporate office complex CCTV network" loading="lazy">
+          <div class="proj-overlay" aria-hidden="true"></div>
+        </div>
+        <div class="proj-info">
+          <span class="proj-type">Commercial · Surveillance</span>
+          <h3 class="proj-name">VGC Corporate Office Complex</h3>
+          <p class="proj-meta">64-camera network · Remote monitoring · Lagos</p>
+        </div>
+      </article>
+
+      <article class="proj-card half" onclick="openPage(null,'page-projects')">
+        <div class="proj-media">
+          <img src="./image/project-abuja.webp" alt="Abuja hospital critical power backup installation" loading="lazy">
+          <div class="proj-overlay" aria-hidden="true"></div>
+        </div>
+        <div class="proj-info">
+          <span class="proj-type">Healthcare · Power Infrastructure</span>
+          <h3 class="proj-name">Abuja Private Hospital</h3>
+          <p class="proj-meta">30kVA critical backup · 24hr uptime</p>
+        </div>
+      </article>
+
+      <article class="proj-card half" onclick="openPage(null,'page-projects')">
+        <div class="proj-media">
+          <img src="./image/project-ikoyi.webp" alt="Ikoyi gated estate full automation and smart access infrastructure" loading="lazy">
+          <div class="proj-overlay" aria-hidden="true"></div>
+        </div>
+        <div class="proj-info">
+          <span class="proj-type">Estate · Full Automation</span>
+          <h3 class="proj-name">Ikoyi Gated Development</h3>
+          <p class="proj-meta">Smart access · Automation · Perimeter surveillance</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="education" id="education" aria-labelledby="edu-hl">
+  <div class="wrap">
+    <div class="edu-head">
+      <div class="edu-eyebrow rev"><span class="label-text">Before You Invest</span></div>
+      <h2 class="d-md edu-hl rev d1" id="edu-hl">Most failures begin<br>long before<br><em>installation day.</em></h2>
+      <p class="edu-intro rev d2">Wrong inverter sizing. Poor battery planning. Undersized cabling. No surge protection. Every one of these is an engineering decision made before a component is purchased.</p>
+    </div>
+
+    <div class="edu-grid">
+      <article class="edu-card rev" onclick="openPage(null,'page-knowledge')">
+        <div class="edu-icon" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="7" stroke="currentColor" stroke-width="1.2"/><path d="M9 5.5V9l2.5 2.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></div>
+        <h3 class="edu-title">How to properly size an inverter</h3>
+        <p class="edu-body">Inverter sizing is calculated from peak load, not average consumption. Getting this wrong creates a system that works on quiet days and fails when you need it most.</p>
+        <svg class="edu-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </article>
+
+      <article class="edu-card rev d1" onclick="openPage(null,'page-knowledge')">
+        <div class="edu-icon" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none"><rect x="3" y="5" width="12" height="8" rx="2" stroke="currentColor" stroke-width="1.2"/><path d="M6 5V4M12 5V4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></div>
+        <h3 class="edu-title">Battery lifespan realities</h3>
+        <p class="edu-body">Lithium batteries degrade faster under high temperatures, improper charge cycles, and undersized wiring. Proper management doubles usable lifespan.</p>
+        <svg class="edu-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </article>
+
+      <article class="edu-card rev d2" onclick="openPage(null,'page-knowledge')">
+        <div class="edu-icon" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none"><path d="M3 9h12M9 3v12" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></div>
+        <h3 class="edu-title">Why cable quality changes everything</h3>
+        <p class="edu-body">Undersized or low-grade wiring creates resistance. Resistance creates heat. Heat degrades insulation and creates fire risk. This is not where cost should be cut.</p>
+        <svg class="edu-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </article>
+
+      <article class="edu-card rev" onclick="openPage(null,'page-knowledge')">
+        <div class="edu-icon" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none"><path d="M9 2C9 2 3.5 6.5 3.5 10a5.5 5.5 0 0011 0C14.5 6.5 9 2 9 2Z" stroke="currentColor" stroke-width="1.2"/></svg></div>
+        <h3 class="edu-title">Grid instability and surge protection</h3>
+        <p class="edu-body">Nigerian grid power comes with voltage spikes and harmonic distortion. Without protection, every grid reconnection puts your equipment at risk.</p>
+        <svg class="edu-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </article>
+
+      <article class="edu-card rev d1" onclick="openPage(null,'page-knowledge')">
+        <div class="edu-icon" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="3" stroke="currentColor" stroke-width="1.2"/><circle cx="9" cy="9" r="7" stroke="currentColor" stroke-width="1.2" stroke-dasharray="2.5 2"/></svg></div>
+        <h3 class="edu-title">Common CCTV installation mistakes</h3>
+        <p class="edu-body">Cameras with backlighting. No night vision at entry points. No backup power on recorders. Systems that appear to work until they are actually needed.</p>
+        <svg class="edu-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </article>
+
+      <article class="edu-card rev d2" onclick="openPage(null,'page-knowledge')">
+        <div class="edu-icon" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none"><rect x="2" y="2" width="14" height="14" rx="3" stroke="currentColor" stroke-width="1.2"/><path d="M6 9h6M9 6v6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></div>
+        <h3 class="edu-title">Automation infrastructure planning</h3>
+        <p class="edu-body">Smart automation requires proper network infrastructure, power conditioning, and structured cabling before any device is installed. Retrofitting these foundations costs significantly more.</p>
+        <svg class="edu-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-sec" id="contact-sec" aria-labelledby="contact-hl">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div class="contact-left">
+        <div class="contact-eyebrow rev"><span class="label-text">How It Starts</span></div>
+        <h2 class="d-md contact-hl rev d1" id="contact-hl">From first contact<br>to engineered<br><em>infrastructure.</em></h2>
+        <p class="contact-body rev d2">Every engagement begins with a professional site inspection. No remote estimates. No generic proposals. We need to understand your property, your load behavior, and your operational requirements before recommending anything.</p>
+        <div class="process-list rev d3">
+          <div class="proc-step"><span class="proc-num">01</span><div><p class="proc-title">Initial Consultation</p><p class="proc-desc">You describe your property and requirements. We assess scope and schedule accordingly.</p></div></div>
+          <div class="proc-step"><span class="proc-num">02</span><div><p class="proc-title">Professional Site Inspection</p><p class="proc-desc">Our engineers visit the property for load analysis, infrastructure audit, and structural review.</p></div></div>
+          <div class="proc-step"><span class="proc-num">03</span><div><p class="proc-title">Engineering Report and BOQ</p><p class="proc-desc">Full engineering recommendation with specifications, component list, and investment estimate range.</p></div></div>
+          <div class="proc-step"><span class="proc-num">04</span><div><p class="proc-title">Deployment and Commissioning</p><p class="proc-desc">Scheduled installation, system commissioning, handover documentation, and post-installation support.</p></div></div>
+        </div>
+      </div>
+
+      <div class="rev d4">
+        <div class="contact-card">
+          <div class="contact-card-head">
+            <h3 class="contact-card-hl">Book a Site Inspection</h3>
+            <p class="contact-card-sub">Professional engineering assessment for your property</p>
+          </div>
+          <form class="contact-form" id="contactForm" onsubmit="handleSubmit(event)" novalidate>
+            <div class="f-row">
+              <div class="f-field"><label for="fn" class="f-label">First Name</label><input type="text" id="fn" name="firstName" class="f-input" placeholder="Emeka" autocomplete="given-name" required></div>
+              <div class="f-field"><label for="ln" class="f-label">Last Name</label><input type="text" id="ln" name="lastName" class="f-input" placeholder="Okafor" autocomplete="family-name" required></div>
+            </div>
+            <div class="f-field"><label for="em" class="f-label">Email Address</label><input type="email" id="em" name="email" class="f-input" placeholder="emeka@company.com" autocomplete="email" required></div>
+            <div class="f-field"><label for="ph" class="f-label">Phone / WhatsApp</label><input type="tel" id="ph" name="phone" class="f-input" placeholder="+234 803 000 0000" autocomplete="tel"></div>
+            <div class="f-field">
+              <label for="pt" class="f-label">Property Type</label>
+              <select id="pt" name="propertyType" class="f-select" required>
+                <option value="" disabled selected>Select property type</option>
+                <option value="residence">Residential Property</option>
+                <option value="commercial">Commercial Facility</option>
+                <option value="estate">Estate Development</option>
+                <option value="industrial">Industrial / Warehouse</option>
+                <option value="hospitality">Hospitality / Hotel</option>
+                <option value="school">School / Institution</option>
+                <option value="church">Religious Institution</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="f-field">
+              <label for="req" class="f-label">Infrastructure Requirements</label>
+              <select id="req" name="requirements" class="f-select">
+                <option value="" disabled selected>What are you looking to install?</option>
+                <option value="solar">Solar + Battery System</option>
+                <option value="cctv">CCTV Surveillance</option>
+                <option value="automation">Smart Automation</option>
+                <option value="full">Full Integrated System</option>
+                <option value="assessment">Infrastructure Assessment Only</option>
+              </select>
+            </div>
+            <div class="f-field"><label for="msg" class="f-label">Additional Context (Optional)</label><textarea id="msg" name="message" class="f-input" rows="3" placeholder="Property details, current setup, specific challenges..." style="resize:vertical;min-height:76px"></textarea></div>
+            <button type="submit" class="f-submit" id="formBtn">Request Site Inspection</button>
+          </form>
+          <a href="https://wa.me/2340000000000?text=Hello%20Kaysaj%2C%20I%20would%20like%20to%20discuss%20an%20infrastructure%20project." class="wa-row" target="_blank" rel="noopener noreferrer" aria-label="Chat with Kaysaj on WhatsApp">
+            <div class="wa-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#25d366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 00-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.556 4.122 1.528 5.855L.057 23.978l6.235-1.635A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.808 9.808 0 01-5.032-1.384l-.36-.214-3.733.979 1.001-3.655-.236-.375A9.808 9.808 0 012.182 12c0-5.417 4.4-9.818 9.818-9.818 5.417 0 9.818 4.4 9.818 9.818 0 5.417-4.4 9.818-9.818 9.818z"/></svg>
+            </div>
+            <div><div class="wa-main">Chat on WhatsApp</div><div class="wa-sub">Typically responds within a few hours</div></div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" aria-labelledby="test-hl">
+  <div class="wrap">
+    <div class="test-head">
+      <div class="test-eyebrow"><span class="label-text">What Clients Say</span></div>
+      <h2 class="d-md rev d1" id="test-hl" style="max-width:500px;margin:0 auto">Built for people who know<br>what failure costs.</h2>
+    </div>
+    <div class="test-grid">
+      <div class="test-card rev"><span class="test-q" aria-hidden="true">"</span><p class="test-text">We had three different solar vendors before Kaysaj. None of them did a proper load analysis. Kaysaj sized our system correctly the first time and it has not had a single failure in two years.</p><div class="test-author"><div class="test-avatar" aria-hidden="true">AO</div><div><p class="test-name">Adewale Ogundimu</p><p class="test-role">Director, Commercial Property · Lekki, Lagos</p></div></div></div>
+      <div class="test-card rev d1"><span class="test-q" aria-hidden="true">"</span><p class="test-text">The cable management alone was worth it. Every other installer I have used leaves a mess. Kaysaj treats every installation like it will be inspected. Because it will be.</p><div class="test-author"><div class="test-avatar" aria-hidden="true">CN</div><div><p class="test-name">Chioma Nwosu</p><p class="test-role">Facility Manager · Corporate Office, Victoria Island</p></div></div></div>
+      <div class="test-card rev d2"><span class="test-q" aria-hidden="true">"</span><p class="test-text">We needed our surveillance system to stay online during power outages. Kaysaj was the only company that treated this as an engineering requirement and not an afterthought.</p><div class="test-author"><div class="test-avatar" aria-hidden="true">EM</div><div><p class="test-name">Emmanuel Mbah</p><p class="test-role">Security Director · Residential Estate, Abuja</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSING -->
+<section class="closing" aria-labelledby="closing-hl">
+  <div class="closing-glow" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="closing-inner">
+      <div class="closing-eyebrow"><span class="label-text">Infrastructure Should Create Confidence</span></div>
+      <h2 class="d-lg closing-hl rev d1" id="closing-hl">Power stable.<br>Surveillance online.<br><em>Systems working together.</em></h2>
+      <p class="closing-body rev d2">That is the role of engineered infrastructure. Not individual products installed by separate contractors, but one resilient ecosystem designed from the beginning to protect your property and keep your operations running.</p>
+      <div class="closing-actions rev d3">
+        <button class="btn-p" onclick="smoothTo(null,'config-section')">
+          Start Infrastructure Assessment
+          <svg viewBox="0 0 13 13" fill="none" aria-hidden="true"><path d="M2 6.5h9M6.5 2l4.5 4.5-4.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="btn-g" onclick="smoothTo(null,'contact-sec')">Book Site Inspection</button>
+      </div>
+      <p class="closing-note rev d4">No commitment required for initial consultation · Lagos, Nigeria · Operating internationally</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer" aria-label="Site footer">
+  <div class="wrap">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-brand-name">KAYSAJ</span>
+        <span class="footer-brand-tag">Alternative Energy</span>
+        <p class="footer-brand-desc">Engineering integrated solar, surveillance, and automation infrastructure for properties that cannot afford failure. Lagos, Nigeria.</p>
+      </div>
+      <div class="footer-links-col">
+        <span class="footer-col-title">Pages</span>
+        <div class="footer-links">
+          <a class="footer-link" onclick="smoothTo(null,'services')">Services</a>
+          <a class="footer-link" onclick="openPage(null,'page-projects')">Projects</a>
+          <a class="footer-link" onclick="openPage(null,'page-knowledge')">Knowledge</a>
+          <a class="footer-link" onclick="smoothTo(null,'contact-sec')">Contact</a>
+        </div>
+      </div>
+      <div class="footer-links-col">
+        <span class="footer-col-title">Legal</span>
+        <div class="footer-links">
+          <a class="footer-link" onclick="openPage(null,'page-privacy')">Privacy Policy</a>
+          <a class="footer-link" onclick="openPage(null,'page-terms')">Terms of Service</a>
+          <a class="footer-link" href="mailto:kaysajaltenergy@outlook.com">kaysajaltenergy@outlook.com</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2025 Kaysaj Alternative Energy. All rights reserved.</span>
+      <div class="footer-legal">
+        <a class="footer-legal-link" onclick="openPage(null,'page-privacy')">Privacy</a>
+        <a class="footer-legal-link" onclick="openPage(null,'page-terms')">Terms</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</main><!-- end homeMain -->
+
+<!-- ================================================================
+     INNER PAGES
+     ================================================================ -->
+
+<!-- PROJECTS PAGE -->
+<div class="inner-page" id="page-projects" aria-label="Projects page" role="main">
+  <nav class="inner-page-nav">
+    <div class="wrap">
+      <div class="inner-page-nav-inner">
+        <button class="inner-page-back" onclick="closePage('page-projects')" aria-label="Back to home">
+          <svg viewBox="0 0 14 14" fill="none"><path d="M10 7H4M7 10L4 7l3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Back
+        </button>
+        <span class="inner-page-title">Verified Installations</span>
+        <div style="width:60px"></div>
+      </div>
+    </div>
+  </nav>
+  <div class="inner-page-content">
+    <div class="knowledge-eyebrow"><span class="label-text">Verified Installations</span></div>
+    <h1>Real systems.<br><em>Real properties.</em></h1>
+    <p class="inner-lede">Every project listed here was designed, engineered, and installed by our team. These are not rendered concepts. They are operational systems. Photography will be updated as we receive client approval for each installation.</p>
+
+    <div class="projects-inner-grid">
+      <div class="project-detail-card">
+        <div class="project-detail-img"><img src="./image/project-lekki.webp" alt="Lekki Phase 1 residential estate solar installation" loading="lazy"></div>
+        <div class="project-detail-info">
+          <span class="project-detail-type">Residential · Solar + Battery · Lagos</span>
+          <h3 class="project-detail-name">Lekki Phase 1 Estate Residence</h3>
+          <p class="project-detail-meta">15kVA hybrid system · 20kWh lithium battery bank · 2023</p>
+          <p class="project-detail-desc">Complete hybrid solar installation for a 6-bedroom residential property. System handles full property load including air conditioning, with 48-hour backup autonomy. Includes surge protection, automatic transfer switch, and remote monitoring.</p>
+        </div>
+      </div>
+
+      <div class="project-detail-card">
+        <div class="project-detail-img"><img src="./image/project-vgc.webp" alt="VGC corporate office CCTV surveillance installation" loading="lazy"></div>
+        <div class="project-detail-info">
+          <span class="project-detail-type">Commercial · Surveillance · Lagos</span>
+          <h3 class="project-detail-name">VGC Corporate Office Complex</h3>
+          <p class="project-detail-meta">64-camera network · NVR storage · Remote access · 2023</p>
+          <p class="project-detail-desc">Enterprise-grade surveillance infrastructure for a multi-floor commercial office complex. Covers all entry points, parking, corridors, and server rooms. Includes power-isolated backup, offsite storage replication, and 24/7 remote monitoring capability.</p>
+        </div>
+      </div>
+
+      <div class="project-detail-card">
+        <div class="project-detail-img"><img src="./image/project-abuja.webp" alt="Abuja private hospital critical power backup system" loading="lazy"></div>
+        <div class="project-detail-info">
+          <span class="project-detail-type">Healthcare · Critical Power · Abuja</span>
+          <h3 class="project-detail-name">Abuja Private Hospital</h3>
+          <p class="project-detail-meta">30kVA critical backup · 7-day autonomy · 2022</p>
+          <p class="project-detail-desc">Critical infrastructure power system for a 40-bed private hospital. Required zero-interruption transfer for surgical suites and ICU equipment. Designed with N+1 redundancy, medical-grade UPS integration, and automated load shedding for non-critical circuits.</p>
+        </div>
+      </div>
+
+      <div class="project-detail-card">
+        <div class="project-detail-img"><img src="./image/project-ikoyi.webp" alt="Ikoyi gated estate full automation and smart access control" loading="lazy"></div>
+        <div class="project-detail-info">
+          <span class="project-detail-type">Estate · Full Automation · Lagos</span>
+          <h3 class="project-detail-name">Ikoyi Gated Development</h3>
+          <p class="project-detail-meta">Smart access · 32-camera perimeter · Full automation · 2024</p>
+          <p class="project-detail-desc">Integrated infrastructure for a 24-unit gated residential development. Smart gate management, biometric access, perimeter CCTV, automatic lighting, and centralised energy management. All systems managed from a single operations dashboard.</p>
+        </div>
+      </div>
+
+      <div class="project-detail-card">
+        <div class="project-detail-img"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80&auto=format&fit=crop" alt="Church facility solar and automation installation" loading="lazy"></div>
+        <div class="project-detail-info">
+          <span class="project-detail-type">Religious Institution · Solar + Automation · Lagos</span>
+          <h3 class="project-detail-name">Mainland Church Facility</h3>
+          <p class="project-detail-meta">20kVA solar system · Smart lighting · CCTV · 2023</p>
+          <p class="project-detail-desc">Full infrastructure solution for a 3,000-capacity church facility. Solar system covers full load during services. Smart lighting automation for main auditorium, offices, and car parks. CCTV covering all exits, car park, and children's areas.</p>
+        </div>
+      </div>
+
+      <div class="project-detail-card">
+        <div class="project-detail-img"><img src="./image/project-agbara.webp" alt="Warehouse and industrial facility power infrastructure" loading="lazy"></div>
+        <div class="project-detail-info">
+          <span class="project-detail-type">Industrial · Power Infrastructure · Ogun State</span>
+          <h3 class="project-detail-name">Agbara Industrial Warehouse</h3>
+          <p class="project-detail-meta">45kVA system · Cold storage protection · Surveillance · 2024</p>
+          <p class="project-detail-desc">Heavy-duty power infrastructure for a food-grade cold storage warehouse. Grid-interactive solar system with battery buffer to prevent cold chain interruption. Industrial CCTV for loading bays, cold rooms, and perimeter security.</p>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:48px;padding:32px;background:var(--bg-2);border:1px solid var(--b-faint);border-radius:6px;text-align:center">
+      <p style="font-family:var(--f-serif);font-size:22px;color:var(--ink-100);margin-bottom:12px">Have a project in mind?</p>
+      <p style="font-size:14px;font-weight:300;color:var(--ink-300);margin-bottom:24px">Start with an engineering consultation. No commitment required.</p>
+      <button class="btn-p" onclick="closePage('page-projects');smoothTo(null,'contact-sec')">Book a Site Inspection</button>
+    </div>
+  </div>
+</div>
+
+<!-- KNOWLEDGE PAGE -->
+<div class="inner-page" id="page-knowledge" aria-label="Knowledge base" role="main">
+  <nav class="inner-page-nav">
+    <div class="wrap">
+      <div class="inner-page-nav-inner">
+        <button class="inner-page-back" onclick="closePage('page-knowledge')" aria-label="Back to home">
+          <svg viewBox="0 0 14 14" fill="none"><path d="M10 7H4M7 10L4 7l3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Back
+        </button>
+        <span class="inner-page-title">Engineering Knowledge</span>
+        <div style="width:60px"></div>
+      </div>
+    </div>
+  </nav>
+  <div class="inner-page-content">
+    <div class="knowledge-eyebrow"><span class="label-text">Before You Invest</span></div>
+    <h1>What every property<br>owner should know.</h1>
+    <p class="inner-lede">Most infrastructure failures are not random. They are the predictable outcome of decisions made weeks or months before installation day. This knowledge base exists to help property owners make better decisions before any money is spent.</p>
+
+    <h2>01 — How to properly size an inverter</h2>
+    <p>The most common mistake in solar installations is sizing the inverter to average consumption rather than peak demand. When your air conditioning, refrigerator, and water pump all start simultaneously — which happens every morning — the combined startup current can be three to four times their rated wattage.</p>
+    <p>A correctly sized inverter accounts for this startup surge, allows a 20-25% headroom above calculated peak load, and is matched to your battery bank's charge/discharge rate. Undersizing an inverter by even 20% will cause the system to trip during peak demand — precisely when it is most needed.</p>
+    <ul>
+      <li>Calculate peak load by summing all critical appliances at startup, not at steady-state consumption</li>
+      <li>Add 20-25% headroom to your peak load figure before selecting inverter size</li>
+      <li>Match inverter input voltage to your battery bank (48V systems are standard for anything above 3kVA)</li>
+      <li>Ensure your inverter is compatible with your solar charge controller and battery chemistry</li>
+      <li>Size for future expansion — adding capacity later costs significantly more than getting it right first</li>
+    </ul>
+
+    <h2>02 — Battery lifespan realities</h2>
+    <p>Lithium iron phosphate (LiFePO4) batteries are the current standard for serious solar installations. They offer 3,000-5,000 charge cycles at 80% depth of discharge, compared to 300-500 cycles for sealed lead-acid alternatives. But even the best batteries degrade faster than they should when conditions are wrong.</p>
+    <p>Heat is the primary enemy. Every 10°C above 25°C approximately doubles the rate of capacity degradation. This means a battery room without proper ventilation or air conditioning in Lagos will lose years of life, regardless of battery quality.</p>
+    <ul>
+      <li>Maintain battery room temperature below 35°C — ideally 20-25°C for maximum lifespan</li>
+      <li>Operate at 20-80% depth of discharge for daily cycling, not 0-100%</li>
+      <li>Use a battery management system (BMS) — non-negotiable for any lithium installation</li>
+      <li>Never mix old and new batteries, or batteries of different capacities, in the same bank</li>
+      <li>Ensure proper ventilation — hydrogen off-gassing from lead-acid, heat from lithium</li>
+    </ul>
+
+    <h2>03 — Why cable quality determines system reliability</h2>
+    <p>Cables are rarely visible once an installation is complete, which is why they are the most common place for cost-cutting. It is also the most consequential place to cut costs. Undersized cabling in a solar DC circuit creates resistance proportional to its length squared. That resistance generates heat. That heat degrades insulation, corrodes terminals, and in serious cases causes fires.</p>
+    <p>In a 48V DC system, the voltage is low but the current is extremely high — sometimes 200A or more. At those currents, every fraction of a millimeter of cross-sectional area matters. A 25mm² cable where 50mm² is required will run warm all the time and hot under load. After 18-24 months, it will fail.</p>
+    <ul>
+      <li>DC wiring must be sized for the full short-circuit current of your solar array, not the operating current</li>
+      <li>Use copper cables, not aluminium — aluminium requires much larger cross-sections for equivalent performance</li>
+      <li>All DC connections must use appropriate compression lugs, not bare wire wrapped around terminals</li>
+      <li>Inspect all cable routes for sharp bends, pinch points, and heat sources</li>
+      <li>Use UV-resistant conduit for all outdoor cable runs</li>
+    </ul>
+
+    <h2>04 — Grid instability and surge protection</h2>
+    <p>The Nigerian grid delivers power with significant voltage variation. Readings of 180V or 260V where 220V is expected are common. Each time grid power reconnects after an outage, it arrives with a transient surge that can destroy sensitive electronics — inverters, charge controllers, NVR recorders, automation controllers — unless they are protected.</p>
+    <ul>
+      <li>Install a whole-property surge protection device (SPD) rated for your maximum expected surge energy</li>
+      <li>Use an automatic voltage regulator (AVR) upstream of sensitive equipment where the inverter does not provide voltage regulation</li>
+      <li>Ensure your automatic transfer switch (ATS) has a configurable time delay on grid reconnection</li>
+      <li>Ground all equipment properly — poor earthing is the second most common cause of equipment damage</li>
+    </ul>
+
+    <h2>05 — Common CCTV installation mistakes</h2>
+    <p>A surveillance system that fails during a security incident is worse than no system at all — it creates false confidence. The most common failures we correct when auditing existing installations are not equipment failures but installation decisions.</p>
+    <ul>
+      <li>Cameras positioned facing east or west without shade capture sun glare for 2-4 hours per day, rendering footage useless during those windows</li>
+      <li>Cameras without IR illumination produce black footage at night even when the camera claims night-vision capability</li>
+      <li>NVR recorders on the same power circuit as the main supply go offline during power cuts — the exact moment they are most needed</li>
+      <li>Hard drives in NVR recorders require 2-4 weeks of continuous footage storage minimum; many installations are configured for 3-5 days</li>
+      <li>Cameras mounted too high cannot capture facial recognition-quality footage; optimal mounting height for facial identification is 2.5-3.5 metres</li>
+    </ul>
+
+    <h2>06 — Automation infrastructure planning</h2>
+    <p>Smart automation is not a product you install. It is a system architecture you design. The most expensive automation mistakes occur when devices are purchased before the network, power, and data infrastructure is in place to support them.</p>
+    <ul>
+      <li>All automation requires stable, low-latency network infrastructure — a consumer-grade router with intermittent connectivity will cause smart devices to behave unpredictably</li>
+      <li>Smart lighting requires neutral wire at every switch point — retrofitting this in an existing property requires significant electrical work</li>
+      <li>Access control and intercom systems require dedicated structured cabling — Wi-Fi-only systems are unreliable for security-critical applications</li>
+      <li>Plan for power conditioning at the automation controller level — voltage spikes will corrupt firmware and damage controllers</li>
+      <li>All automation should have a manual fallback — a smart gate that cannot open manually during a system failure is a security and safety hazard</li>
+    </ul>
+
+    <div style="margin-top:48px;padding:32px;background:var(--bg-2);border:1px solid var(--b-faint);border-radius:6px">
+      <p style="font-family:var(--f-serif);font-size:20px;color:var(--ink-100);margin-bottom:10px">Have a specific engineering question?</p>
+      <p style="font-size:14px;font-weight:300;color:var(--ink-300);margin-bottom:22px">Our team is available to answer questions before you commit to any investment.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <button class="btn-p" onclick="closePage('page-knowledge');smoothTo(null,'contact-sec')">Speak With an Engineer</button>
+        <a href="https://wa.me/2340000000000?text=I%20have%20a%20question%20about%20my%20infrastructure%20project." class="btn-g" target="_blank" rel="noopener">WhatsApp Us</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PRIVACY PAGE -->
+<div class="inner-page" id="page-privacy" aria-label="Privacy Policy" role="main">
+  <nav class="inner-page-nav">
+    <div class="wrap">
+      <div class="inner-page-nav-inner">
+        <button class="inner-page-back" onclick="closePage('page-privacy')" aria-label="Back to home">
+          <svg viewBox="0 0 14 14" fill="none"><path d="M10 7H4M7 10L4 7l3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Back
+        </button>
+        <span class="inner-page-title">Privacy Policy</span>
+        <div style="width:60px"></div>
+      </div>
+    </div>
+  </nav>
+  <div class="inner-page-content">
+    <h1>Privacy Policy</h1>
+    <p class="inner-lede">Kaysaj Alternative Energy respects your privacy. This policy explains what information we collect, how we use it, and your rights in relation to it. Last updated: January 2025.</p>
+
+    <h2>Information we collect</h2>
+    <p>When you submit an inquiry or booking request through this website, we collect the information you provide directly: your name, email address, phone number, property type, and any additional context you share. We do not collect information beyond what is necessary to respond to your inquiry and schedule an engineering assessment.</p>
+    <p>We may also collect basic analytics data through Google Analytics and Microsoft Clarity — this includes pages visited, time on site, and device type. This data is aggregated and not linked to your personal identity.</p>
+
+    <h2>How we use your information</h2>
+    <ul>
+      <li>To respond to your inquiry and schedule a consultation or site inspection</li>
+      <li>To prepare engineering assessments and proposals relevant to your property</li>
+      <li>To communicate project updates if you become a client</li>
+      <li>To improve our website and understand which content is most useful to visitors</li>
+    </ul>
+
+    <h2>Who we share it with</h2>
+    <p>We do not sell, rent, or share your personal information with third parties for marketing purposes. Your contact details may be shared with members of our engineering team who are directly involved in your project assessment. We use Resend for transactional email delivery — your email address is processed through their servers in accordance with their privacy policy.</p>
+
+    <h2>How long we keep it</h2>
+    <p>Inquiry data is retained for 24 months from the date of first contact. If you become a client, project documentation is retained for the duration of the warranty period plus 2 years. You may request deletion of your personal data at any time by contacting us at <a href="mailto:kaysajaltenergy@outlook.com" style="color:var(--el)">kaysajaltenergy@outlook.com</a>.</p>
+
+    <h2>Your rights</h2>
+    <p>You have the right to access the personal data we hold about you, to correct any inaccuracies, and to request deletion. Nigerian data protection is governed by the Nigeria Data Protection Regulation (NDPR). To exercise any of these rights, contact us directly at kaysajaltenergy@outlook.com.</p>
+
+    <h2>Contact</h2>
+    <p>For any privacy-related questions: <a href="mailto:kaysajaltenergy@outlook.com" style="color:var(--el)">kaysajaltenergy@outlook.com</a></p>
+  </div>
+</div>
+
+<!-- TERMS PAGE -->
+<div class="inner-page" id="page-terms" aria-label="Terms of Service" role="main">
+  <nav class="inner-page-nav">
+    <div class="wrap">
+      <div class="inner-page-nav-inner">
+        <button class="inner-page-back" onclick="closePage('page-terms')" aria-label="Back to home">
+          <svg viewBox="0 0 14 14" fill="none"><path d="M10 7H4M7 10L4 7l3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Back
+        </button>
+        <span class="inner-page-title">Terms of Service</span>
+        <div style="width:60px"></div>
+      </div>
+    </div>
+  </nav>
+  <div class="inner-page-content">
+    <h1>Terms of Service</h1>
+    <p class="inner-lede">These terms govern your use of the Kaysaj Alternative Energy website and the services we provide. By submitting an inquiry or engaging our services, you agree to these terms. Last updated: January 2025.</p>
+
+    <h2>Use of this website</h2>
+    <p>This website is provided for informational purposes and to facilitate engineering consultations. All estimates generated through our configurator tool are directional figures only. They do not constitute a binding quotation and are subject to change based on site conditions, current market pricing, and engineering requirements identified during a site inspection.</p>
+
+    <h2>Engineering assessments and quotations</h2>
+    <p>A formal engineering quotation is only issued following a completed site inspection and load analysis. No verbal or estimate-tool figure from this website should be treated as a binding price commitment. Final pricing is confirmed in writing through a formal Bill of Quantities (BOQ) document signed by both parties.</p>
+
+    <h2>Site inspection deposits</h2>
+    <p>Professional site inspections may be subject to a consultation deposit, which is credited against your project cost if you proceed. Deposit terms will be communicated clearly before any payment is requested.</p>
+
+    <h2>Project execution</h2>
+    <ul>
+      <li>All project timelines are confirmed in writing at the point of contract signing</li>
+      <li>Equipment warranties are subject to manufacturer terms and conditions</li>
+      <li>Workmanship warranty is 12 months from commissioning date unless otherwise agreed in writing</li>
+      <li>Any modifications to an installed system by parties other than Kaysaj may void the workmanship warranty</li>
+      <li>Emergency call-out services outside of normal working hours are subject to additional charges as agreed</li>
+    </ul>
+
+    <h2>Limitation of liability</h2>
+    <p>Kaysaj Alternative Energy's liability in relation to any project is limited to the value of that project contract. We are not liable for indirect losses arising from system downtime, including business interruption or data loss, unless caused directly by negligent installation practices on our part.</p>
+
+    <h2>Governing law</h2>
+    <p>These terms are governed by the laws of the Federal Republic of Nigeria. Any disputes shall be subject to the jurisdiction of Nigerian courts.</p>
+
+    <h2>Contact</h2>
+    <p>For any queries about these terms: <a href="mailto:kaysajaltenergy@outlook.com" style="color:var(--el)">kaysajaltenergy@outlook.com</a></p>
+  </div>
+</div>
+
+<!-- SUCCESS MODAL -->
+<div class="modal-overlay" id="successModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <div class="modal-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M5 12l5 5L20 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+    <h3 class="modal-title" id="modalTitle">Request Received</h3>
+    <p class="modal-body">We have received your inspection request and will be in touch within 24 hours to confirm a time. If you need to reach us sooner, use the WhatsApp button below your form.</p>
+    <button class="modal-close" onclick="closeModal()">Done</button>
+  </div>
+</div>
+
+<!-- ================================================================
+     JAVASCRIPT
+     ================================================================ -->
+<script>
+// ---- Theme system ----
+var html = document.documentElement;
+var themeBtn = document.getElementById('themeToggle');
+var themeMobileLabel = document.getElementById('themeToggleLabel');
+
+function applyTheme(theme) {
+  html.setAttribute('data-theme', theme);
+  localStorage.setItem('kaysaj-theme', theme);
+  // Update meta theme-color
+  var metaTheme = document.querySelector('meta[name="theme-color"]');
+  if (metaTheme) {
+    metaTheme.setAttribute('content', theme === 'light' ? '#f9f8f5' : '#1a1f2e');
+  }
+  // Update mobile label
+  if (themeMobileLabel) {
+    themeMobileLabel.textContent = theme === 'light' ? 'Switch to Dark Mode' : 'Switch to Light Mode';
+  }
+}
+
+function toggleTheme() {
+  var current = html.getAttribute('data-theme') || 'dark';
+  applyTheme(current === 'dark' ? 'light' : 'dark');
+}
+
+// Init: check saved preference, then system preference
+(function() {
+  var saved = localStorage.getItem('kaysaj-theme');
+  if (saved) {
+    applyTheme(saved);
+  } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
+    applyTheme('light');
+  } else {
+    applyTheme('dark');
+  }
+})();
+
+themeBtn && themeBtn.addEventListener('click', toggleTheme);
+
+// ---- Scroll progress ----
+var prog = document.getElementById('prog');
+window.addEventListener('scroll', function() {
+  var pct = window.scrollY / (document.documentElement.scrollHeight - window.innerHeight);
+  prog.style.transform = 'scaleX(' + Math.min(pct, 1) + ')';
+}, { passive: true });
+
+// ---- Nav scroll ----
+var nav = document.getElementById('mainNav');
+window.addEventListener('scroll', function() {
+  nav.classList.toggle('scrolled', window.scrollY > 36);
+}, { passive: true });
+nav.classList.toggle('scrolled', window.scrollY > 36);
+
+// ---- Reveal observer ----
+var revObs = new IntersectionObserver(function(entries) {
+  entries.forEach(function(e) {
+    if (e.isIntersecting) { e.target.classList.add('on'); revObs.unobserve(e.target); }
+  });
+}, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.rev').forEach(function(el) { revObs.observe(el); });
+
+// ---- Reduced motion ----
+if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.querySelectorAll('.rev').forEach(function(el) {
+    el.style.transition = 'none'; el.classList.add('on');
+  });
+  var mq = document.querySelector('.marquee-track');
+  if (mq) mq.style.animation = 'none';
+}
+
+// ---- Smooth scroll ----
+function smoothTo(e, id) {
+  if (e) e.preventDefault();
+  // Close any open pages first
+  document.querySelectorAll('.inner-page.open').forEach(function(p) { p.classList.remove('open'); });
+  document.body.style.overflow = '';
+  var el = document.getElementById(id);
+  if (!el) return;
+  setTimeout(function() {
+    var top = el.getBoundingClientRect().top + window.scrollY - 80;
+    window.scrollTo({ top: top, behavior: 'smooth' });
+  }, 50);
+}
+
+// ---- Page navigation ----
+function openPage(e, id) {
+  if (e) e.preventDefault();
+  var page = document.getElementById(id);
+  if (!page) return;
+  page.classList.add('open');
+  page.scrollTop = 0;
+  document.body.style.overflow = 'hidden';
+  closeMobileDrawer();
+}
+
+function closePage(id) {
+  var page = document.getElementById(id);
+  if (page) page.classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+function showHome(e) {
+  if (e) e.preventDefault();
+  document.querySelectorAll('.inner-page.open').forEach(function(p) { p.classList.remove('open'); });
+  document.body.style.overflow = '';
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+// ESC to close pages
+document.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape') {
+    document.querySelectorAll('.inner-page.open').forEach(function(p) { p.classList.remove('open'); });
+    document.body.style.overflow = '';
+    var modal = document.getElementById('successModal');
+    if (modal.classList.contains('open')) { modal.classList.remove('open'); }
+    if (mobileOpen) closeMobileDrawer();
+  }
+});
+
+// ---- Mobile drawer ----
+var mobileOpen = false;
+var burger = document.getElementById('navBurger');
+var drawer = document.getElementById('mobileDrawer');
+
+burger.addEventListener('click', function() {
+  mobileOpen = !mobileOpen;
+  burger.classList.toggle('open', mobileOpen);
+  drawer.classList.toggle('open', mobileOpen);
+  drawer.setAttribute('aria-hidden', String(!mobileOpen));
+  burger.setAttribute('aria-expanded', String(mobileOpen));
+  document.body.style.overflow = mobileOpen ? 'hidden' : '';
+});
+
+function closeMobileDrawer() {
+  mobileOpen = false;
+  burger.classList.remove('open');
+  drawer.classList.remove('open');
+  drawer.setAttribute('aria-hidden', 'true');
+  burger.setAttribute('aria-expanded', 'false');
+  document.body.style.overflow = '';
+}
+
+function drawerNav(e, id) {
+  if (e) e.preventDefault();
+  closeMobileDrawer();
+  setTimeout(function() { smoothTo(null, id); }, 320);
+}
+
+function drawerOpenPage(e, id) {
+  if (e) e.preventDefault();
+  closeMobileDrawer();
+  setTimeout(function() { openPage(null, id); }, 320);
+}
+
+// ---- Service tabs ----
+function sTab(id, btn) {
+  document.querySelectorAll('.s-tab').forEach(function(t) {
+    t.classList.remove('on'); t.setAttribute('aria-selected', 'false');
+  });
+  document.querySelectorAll('.s-panel').forEach(function(p) { p.classList.remove('on'); });
+  btn.classList.add('on'); btn.setAttribute('aria-selected', 'true');
+  var panel = document.getElementById('panel-' + id);
+  if (panel) panel.classList.add('on');
+}
+
+// ---- Estimator engine ----
+var estStep = 1;
+var estData = {};
+var estSteps = 4;
+
+// Pricing matrix (₦ millions — rough 2025 estimates)
+var pricing = {
+  solar: {
+    small:  { min: 4.5,  max: 9,   label: 'Under 5kVA residential solar system' },
+    medium: { min: 9,    max: 22,  label: '5–15kVA hybrid solar + battery system' },
+    large:  { min: 22,   max: 55,  label: '15–30kVA commercial hybrid system' },
+    xlarge: { min: 55,   max: 150, label: '30kVA+ industrial solar infrastructure' }
+  },
+  cctv: {
+    small:  { min: 1.2,  max: 3,   label: 'Basic residential CCTV system' },
+    medium: { min: 3,    max: 8,   label: 'Commercial CCTV with NVR storage' },
+    large:  { min: 8,    max: 20,  label: 'Enterprise surveillance network' },
+    xlarge: { min: 20,   max: 60,  label: 'Multi-site enterprise CCTV infrastructure' }
+  },
+  automation: {
+    small:  { min: 2,    max: 5,   label: 'Basic smart home automation' },
+    medium: { min: 5,    max: 15,  label: 'Full residential automation system' },
+    large:  { min: 15,   max: 40,  label: 'Commercial building automation' },
+    xlarge: { min: 40,   max: 120, label: 'Estate-wide automation infrastructure' }
+  },
+  full: {
+    small:  { min: 8,    max: 16,  label: 'Integrated solar + CCTV + automation (small property)' },
+    medium: { min: 18,   max: 42,  label: 'Integrated system for medium commercial property' },
+    large:  { min: 45,   max: 110, label: 'Full integrated infrastructure (large facility)' },
+    xlarge: { min: 110,  max: 320, label: 'Enterprise estate or industrial integrated system' }
+  }
+};
+
+var backupMultipliers = {
+  minimal: { x: 1.0, label: '8–12 hours backup' },
+  standard: { x: 1.3, label: '1–2 day battery autonomy' },
+  extended: { x: 1.8, label: '3–5 day battery storage' },
+  critical: { x: 2.5, label: '7+ day critical infrastructure' }
+};
+
+var propertyMultipliers = {
+  residence: 1.0,
+  commercial: 1.15,
+  estate: 1.4,
+  industrial: 1.25
+};
+
+function estPick(btn) {
+  var grp = btn.getAttribute('data-grp');
+  var val = btn.getAttribute('data-val');
+  var parent = btn.closest('.est-opts');
+  parent.querySelectorAll('.est-opt').forEach(function(o) { o.classList.remove('sel'); });
+  btn.classList.add('sel');
+  estData[grp] = val;
+  updateEstNav();
+}
+
+function updateEstNav() {
+  var nextBtn = document.getElementById('estNextBtn');
+  var footNote = document.getElementById('estFootNote');
+  var stepKeys = ['prop', 'infra', 'load', 'backup'];
+  var key = stepKeys[estStep - 1];
+  var hasSelection = !!estData[key];
+  nextBtn.disabled = !hasSelection;
+  footNote.textContent = hasSelection ? 'Click Continue to proceed' : 'Select an option above to continue';
+}
+
+function updateDots() {
+  var dots = document.querySelectorAll('.est-step-dot');
+  dots.forEach(function(d, i) {
+    d.classList.remove('done', 'active');
+    if (i < estStep - 1) d.classList.add('done');
+    else if (i === estStep - 1) d.classList.add('active');
+  });
+}
+
+function estNext() {
+  var stepKeys = ['prop', 'infra', 'load', 'backup'];
+  if (!estData[stepKeys[estStep - 1]]) return;
+
+  if (estStep < estSteps) {
+    document.getElementById('est-step-' + estStep).style.display = 'none';
+    estStep++;
+    document.getElementById('est-step-' + estStep).style.display = '';
+    updateDots();
+    updateEstNav();
+    document.getElementById('estBackBtn').style.display = '';
+    if (estStep === estSteps) {
+      document.getElementById('estNextBtn').textContent = 'Get Estimate';
+    }
+  } else {
+    showEstResult();
+  }
+}
+
+function estBack() {
+  if (estStep <= 1) return;
+  document.getElementById('est-step-' + estStep).style.display = 'none';
+  estStep--;
+  document.getElementById('est-step-' + estStep).style.display = '';
+  updateDots();
+  updateEstNav();
+  document.getElementById('estNextBtn').textContent = 'Continue';
+  if (estStep === 1) document.getElementById('estBackBtn').style.display = 'none';
+}
+
+function formatCurrency(n) {
+  if (n >= 1000) return '₦' + (n/1000).toFixed(1).replace('.0','') + 'B+';
+  return '₦' + Math.round(n) + 'M';
+}
+
+function showEstResult() {
+  var infra = estData.infra || 'solar';
+  var load = estData.load || 'medium';
+  var backup = estData.backup || 'standard';
+  var prop = estData.prop || 'residence';
+
+  var base = pricing[infra] && pricing[infra][load] ? pricing[infra][load] : pricing.solar.medium;
+  var bm = backupMultipliers[backup] || backupMultipliers.standard;
+  var pm = propertyMultipliers[prop] || 1.0;
+
+  var minVal = base.min * bm.x * pm;
+  var maxVal = base.max * bm.x * pm;
+
+  // Only apply backup multiplier to solar-containing systems
+  if (infra === 'cctv' || infra === 'automation') {
+    minVal = base.min * pm;
+    maxVal = base.max * pm;
+  }
+
+  document.getElementById('estRangeVal').textContent = formatCurrency(minVal) + ' – ' + formatCurrency(maxVal);
+  document.getElementById('estRangeNote').textContent = base.label;
+
+  var inclusions = document.getElementById('estInclusions');
+  var items = [];
+  if (infra === 'solar' || infra === 'full') {
+    items.push('Solar panels, mounting structure, and wiring');
+    items.push('Hybrid inverter and charge controller');
+    items.push(bm.label + ' battery bank');
+    items.push('Surge protection and automatic transfer switch');
+  }
+  if (infra === 'cctv' || infra === 'full') {
+    items.push('IP cameras (indoor and outdoor) with night vision');
+    items.push('NVR recorder with hard drive storage');
+    items.push('Structured cabling and conduit installation');
+    items.push('Remote monitoring access setup');
+  }
+  if (infra === 'automation' || infra === 'full') {
+    items.push('Smart switches, sensors, and controllers');
+    items.push('Access control and intercom systems');
+    items.push('Network infrastructure and smart hub');
+    items.push('Mobile app configuration and handover');
+  }
+  items.push('Professional installation and commissioning');
+  items.push('System handover documentation');
+
+  inclusions.innerHTML = items.map(function(item) {
+    return '<div class="est-inclusion-row"><div class="est-inclusion-dot"></div><span>' + item + '</span></div>';
+  }).join('');
+
+  // Switch views
+  document.getElementById('est-steps-view').style.display = 'none';
+  document.getElementById('est-result-view').style.display = '';
+  document.querySelector('.est-widget-foot').style.display = 'none';
+}
+
+function estReset() {
+  estStep = 1;
+  estData = {};
+  // Reset all steps
+  for (var i = 1; i <= estSteps; i++) {
+    var step = document.getElementById('est-step-' + i);
+    if (step) step.style.display = i === 1 ? '' : 'none';
+  }
+  // Clear selections
+  document.querySelectorAll('.est-opt').forEach(function(o) { o.classList.remove('sel'); });
+  updateDots();
+  document.getElementById('estNextBtn').disabled = true;
+  document.getElementById('estNextBtn').textContent = 'Continue';
+  document.getElementById('estBackBtn').style.display = 'none';
+  document.getElementById('estFootNote').textContent = 'Select an option above to continue';
+  document.getElementById('est-steps-view').style.display = '';
+  document.getElementById('est-result-view').style.display = 'none';
+  document.querySelector('.est-widget-foot').style.display = '';
+}
+
+// ---- Form submit (wired to Supabase) ----
+function handleSubmit(e) {
+  e.preventDefault();
+  var form = e.target;
+  var btn = document.getElementById('formBtn');
+
+  // Build the lead object from form fields
+  var formData = {
+    first_name: form.querySelector('[name="firstName"]').value.trim(),
+    last_name: form.querySelector('[name="lastName"]').value.trim(),
+    email: form.querySelector('[name="email"]').value.trim(),
+    phone: form.querySelector('[name="phone"]').value.trim(),
+    property_type: form.querySelector('[name="propertyType"]').value,
+    requirements: form.querySelector('[name="requirements"]').value,
+    message: form.querySelector('[name="message"]').value.trim()
+  };
+
+  // Disable button and show loading state
+  btn.textContent = 'Submitting...';
+  btn.disabled = true;
+
+  // Send to Supabase
+  fetch('https://zrjxoalfiyhctyybcwkx.supabase.co/rest/v1/leads', {    // <-- REPLACE WITH YOUR PROJECT URL
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      'apikey': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InpyanhvYWxmaXloY3R5eWJjd2t4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODAyMjEwMzUsImV4cCI6MjA5NTc5NzAzNX0.PfWgn2cvOvcWnJLDl9ztnzClv-PcPl4TFVECmf7PVx8',                                    // <-- REPLACE WITH YOUR ANON KEY
+      'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InpyanhvYWxmaXloY3R5eWJjd2t4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODAyMjEwMzUsImV4cCI6MjA5NTc5NzAzNX0.PfWgn2cvOvcWnJLDl9ztnzClv-PcPl4TFVECmf7PVx8',                      // <-- REPLACE WITH YOUR ANON KEY
+      'Prefer': 'return=minimal'
+    },
+    body: JSON.stringify(formData)
+  })
+  .then(function(res) {
+    if (res.ok) {
+      // Success: reset form and show success modal
+      form.reset();
+      btn.textContent = 'Request Site Inspection';
+      btn.disabled = false;
+      document.getElementById('successModal').classList.add('open');
+    } else {
+      // Server responded with an error (e.g., 400, 401)
+      throw new Error('Submission failed');
+    }
+  })
+  .catch(function() {
+    // Network error or API error — show retry state
+    btn.textContent = 'Try Again';
+    btn.disabled = false;
+    btn.style.background = 'rgba(255,80,80,0.3)';
+    setTimeout(function() {
+      btn.style.background = '';
+      btn.textContent = 'Request Site Inspection';
+    }, 3000);
+  });
+}
+
+function closeModal() {
+  document.getElementById('successModal').classList.remove('open');
+}
+
+// ---- Smooth anchor hrefs ----
+document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+  a.addEventListener('click', function(e) {
+    var href = a.getAttribute('href');
+    if (href === '#') { e.preventDefault(); return; }
+    var target = document.querySelector(href);
+    if (!target) return;
+    e.preventDefault();
+    var top = target.getBoundingClientRect().top + window.scrollY - 80;
+    window.scrollTo({ top: top, behavior: 'smooth' });
+  });
+});
+</script>
+
+<!-- Structured data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Kaysaj Alternative Energy",
+  "description": "Engineering integrated solar power systems, enterprise surveillance networks, and intelligent automation infrastructure for properties that cannot afford failure.",
+  "url": "https://kaysaj.com",
+  "telephone": "+234-000-000-0000",
+  "email": "kaysajaltenergy@outlook.com",
+  "address": { "@type": "PostalAddress", "addressLocality": "Lagos", "addressCountry": "NG" },
+  "areaServed": ["Lagos", "Abuja", "Port Harcourt", "Nigeria"],
+  "serviceType": ["Solar Power Installation","CCTV Surveillance Systems","Smart Home Automation","Hybrid Inverter Systems","Commercial Security Infrastructure"]
+}
+</script>
+</body>
+</html>
